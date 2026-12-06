@@ -80,3 +80,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .ph-row{display:flex;align-items:center;gap:24px}
 .ph-row .emb{flex:none;color:var(--acc);filter:drop-shadow(0 0 20px color-mix(in srgb,var(--acc) 50%,transparent))}
 @media(max-width:600px){.ph-row{flex-direction:column;align-items:flex-start;gap:14px}.ph-row .emb{width:60px;height:60px}}
+
+/* justified body text across the site */
+p,li,.news li>div,.pub .t,.pub .a,.rp p,.art p,.course p,.ca span{text-align:justify;text-justify:inter-word}
+.sh>p,.btn,.tag,.role-chip,.ptabs,.lbl,.meta,.since,.org{text-align:left}
+footer,footer *{text-align:left}
