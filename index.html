@@ -44,9 +44,9 @@
 .hero h1{font-size:clamp(42px,6.4vw,68px);letter-spacing:-.02em}
 .role{margin:18px 0 0;font-size:clamp(16px,1.9vw,19px);line-height:1.55}
 .role span{color:var(--acc);padding:0 2px;opacity:.8}
-.role b{font-weight:500;white-space:nowrap}
+.role b{font-weight:500}
 .hb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:560px}@media(max-width:420px){.hb{grid-template-columns:repeat(2,minmax(0,1fr))}}.hb .btn{justify-content:center}
-.intro{color:var(--mute);max-width:60ch;margin:18px 0 24px}
+.intro{text-align:justify;color:var(--mute);max-width:60ch;margin:18px 0 24px}
 .photo{position:relative;display:flex;flex-direction:column;align-items:center}
 .photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:1px solid var(--line);box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 10%,transparent),0 30px 70px -30px rgba(0,0,0,.6)}
 @media(max-width:760px){.hgrid{grid-template-columns:1fr}.photo{max-width:200px;order:-1}}
@@ -177,29 +177,34 @@
 .job .card{padding:20px 22px;transition:border-color .2s}
 .job .card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
 .jh{display:flex;gap:16px;align-items:flex-start}
-.jt.logo{background:#fff;padding:4px;overflow:hidden}.jt.logo img{width:100%;height:100%;object-fit:contain;border-radius:10px}
+.jt.logo{width:116px;height:76px;background:#fff;padding:6px 8px;overflow:hidden}
+.jt.logo img{display:block;max-width:100px;max-height:64px;width:auto;height:auto;border-radius:4px}
 .jt{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:14px;background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));color:var(--acc);font:700 12.5px/1.1 Sora,sans-serif;text-align:center;padding:4px}
 .job .card h3{font-size:18.5px;margin:2px 0 0}
 .job .org{color:var(--mute);font-size:15px;margin-top:4px}
 .roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .role-chip{font-size:13px;font-weight:500;padding:4px 10px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);color:var(--ink)}
 .job .card p{margin:12px 0 0;color:var(--mute)}
+.jb{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.jb li{position:relative;padding-left:20px;color:var(--mute)}
+.jb li::before{content:"";position:absolute;left:3px;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--acc);transform:rotate(45deg)}
 .sub{display:flex;align-items:center;gap:12px;font:600 16px Sora,sans-serif;color:var(--ink);margin:40px 0 18px}
 .sub:first-of-type{margin-top:0}
 .sub .n{font:600 12.5px Inter,sans-serif;color:var(--acc);padding:2px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line))}
 .sub::after{content:"";flex:1;height:1px;background:var(--line)}
-@media(max-width:700px){.tl::before,.job::before{display:none}.job{grid-template-columns:1fr;gap:8px}.job .when{text-align:left;padding:0}.job .when b,.job .when span{display:inline;margin:0 6px 0 0}.jt{width:46px;height:46px;font-size:11px}}
+@media(max-width:700px){.jt.logo{width:92px;height:60px}.jt.logo img{max-width:76px;max-height:48px}.tl::before,.job::before{display:none}.job{grid-template-columns:1fr;gap:8px}.job .when{text-align:left;padding:0}.job .when b,.job .when span{display:inline;margin:0 6px 0 0}.jt{width:46px;height:46px;font-size:11px}}
 </style>
 <section class="sec" id="experience">
   <div class="wrap">
     <div class="sh"><h2>Experience</h2><p>Leadership, research and engineering</p></div>
-    <div class="sub">Current roles <span class="n">5</span></div>
+    <div class="sub">Current roles <span class="n">6</span></div>
     <div class="tl">
-      <div class="job"><div class="when"><b>Jul 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-ai-innovators.png" alt="AI Innovators logo" width="256" height="256"></span><div><h3>Founder, Chairman, Chief Executive Officer and Chief Technology Officer</h3><div class="org">AI Innovators</div></div></div><p>Set technology strategy, product roadmap and R&amp;D priorities; lead solution architecture for machine learning, data analytics, natural language processing and AI automation.</p></div></div>
-      <div class="job"><div class="when"><b>Aug 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-gerl.png" alt="Geoenergy Engineering Research Lab (GERL) logo" width="256" height="256"></span><div><h3>Co-founder, Research Director and Principal Applied AI Research Scientist</h3><div class="org">Geoenergy Engineering Research Lab (GERL)</div></div></div><p>Direct research across subsurface energy systems, including CCUS, underground hydrogen storage, geothermal energy and AI-driven solutions, and coordinate interdisciplinary collaboration.</p></div></div>
-      <div class="job"><div class="when"><b>Nov 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt">Sharif</span><div><h3>Guest Lecturer</h3><div class="org">Sharif University of Technology, Tehran</div></div></div><p>Guest lectures on artificial intelligence for enhanced oil recovery, from AI and machine-learning fundamentals to reservoir simulation and smart proxy modeling with CMG.</p></div></div>
-      <div class="job"><div class="when"><b>Feb 2025 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt">POGC</span><div><h3>Forward-Deployed AI Engineer and Digital Oil Field Consultant</h3><div class="org">Pars Oil and Gas Company (POGC) · contract</div></div></div><p>Consultant for Well and Reservoir Facilities Management (WRFM) systems supporting oil and gas field operations, working with the Open Subsurface Data Universe (OSDU) platform to integrate and standardize well and reservoir data.</p></div></div>
-      <div class="job"><div class="when"><b>Jul 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt">EAGE<br>SPE</span><div><h3>Technical committee member</h3><div class="org">EAGE · SPE</div></div></div><p>Committee Member of the EAGE Artificial Intelligence Technical Community and of the EAGE Hydrogen and Energy Storage Technical Community, and of the SPE Data Science and Engineering Analytics (DSEA) Technical Section.</p></div></div>
+      <div class="job"><div class="when"><b>Jul 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-ai-innovators.png" alt="AI Innovators logo"></span><div><h3>Founder, Chairman of the Board and Chief Technology Officer</h3><div class="org">AI Innovators</div></div></div><ul class="jb"><li>Set technology strategy, product roadmap and R&amp;D priorities</li><li>Lead solution architecture for machine learning, data analytics, natural language processing and AI automation</li></ul></div></div>
+      <div class="job"><div class="when"><b>Aug 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-gerl.png" alt="Geoenergy Engineering Research Lab (GERL) logo"></span><div><h3>Co-founder, Research Director and Principal Applied AI Research Scientist</h3><div class="org">Geoenergy Engineering Research Lab (GERL)</div></div></div><ul class="jb"><li>Direct research across subsurface energy systems, including CCUS, underground hydrogen storage, geothermal energy and AI-driven solutions</li><li>Coordinate interdisciplinary collaboration</li></ul></div></div>
+      <div class="job"><div class="when"><b>Nov 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-sharif.png" alt="Sharif University of Technology logo"></span><div><h3>Guest Lecturer</h3><div class="org">Sharif University of Technology, Tehran</div></div></div><ul class="jb"><li>Guest lectures on artificial intelligence for enhanced oil recovery</li><li>Cover AI and machine-learning fundamentals through reservoir simulation and smart proxy modeling with CMG</li></ul></div></div>
+      <div class="job"><div class="when"><b>Feb 2025 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-pogc.png" alt="Pars Oil and Gas Company logo"></span><div><h3>Forward-Deployed AI Engineer and Digital Oil Field Consultant</h3><div class="org">Pars Oil and Gas Company (POGC) · contract</div></div></div><ul class="jb"><li>Consultant for Well and Reservoir Facilities Management (WRFM) systems supporting oil and gas field operations</li><li>Work with the Open Subsurface Data Universe (OSDU) platform to integrate and standardize well and reservoir data</li></ul></div></div>
+      <div class="job"><div class="when"><b>Jul 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-eage.png" alt="EAGE logo"></span><div><h3>Committee Member</h3><div class="org">European Association of Geoscientists and Engineers (EAGE)</div></div></div><div class="roles"><span class="role-chip">Artificial Intelligence Technical Community</span><span class="role-chip">Hydrogen and Energy Storage Technical Community</span></div><ul class="jb"><li>Help shape the technical programme of both communities, including events, webinars and workshops</li><li>Promote knowledge exchange on AI in geoscience and engineering, and on underground hydrogen and energy storage</li><li>Connect academic research with industry practice across the international EAGE membership</li></ul></div></div>
+      <div class="job"><div class="when"><b>Jul 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-spe.png" alt="SPE logo"></span><div><h3>Committee Member</h3><div class="org">Society of Petroleum Engineers (SPE)</div></div></div><div class="roles"><span class="role-chip">Data Science and Engineering Analytics (DSEA) Technical Section</span></div><ul class="jb"><li>Support the section’s technical programme on data science, machine learning and analytics in petroleum engineering</li><li>Help organize webinars, events and knowledge sharing for SPE members worldwide</li><li>Promote good practice in applying AI and data analytics across the upstream industry</li></ul></div></div>
     </div>
     <div class="sub">Previous roles <span class="n" id="pastn"></span></div>
     <div class="tl" id="past"></div>
@@ -404,9 +409,11 @@
 .svg2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
 .cm h3{font-size:16.5px}
 .tile{flex:none;display:grid;place-items:center;min-width:52px;height:52px;padding:0 10px;border-radius:12px;background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));color:var(--acc);font:700 14px/1 Sora,sans-serif;letter-spacing:.01em;white-space:nowrap}
+.tile.timg{background:#fff;padding:5px 7px;overflow:hidden;width:96px;min-width:96px;height:62px}.tile.timg img{display:block;max-width:82px;max-height:52px;width:auto;height:auto;border-radius:4px}
 .cmh{display:flex;gap:14px;align-items:flex-start}
 .pg{display:flex;gap:14px;align-items:flex-start}
-.pg .tile{min-width:118px;height:40px;font-size:13px}
+.pg .tile{min-width:128px;height:56px;font-size:13px}
+.pl2{flex:none;display:grid;place-items:center;width:128px;height:56px;padding:6px 10px;border-radius:12px;background:#fff;border:1px solid var(--line)}.pl2 img{display:block;max-width:108px;max-height:44px;width:auto;height:auto}
 @media(max-width:520px){.pg{flex-direction:column;gap:8px}}
 .cm .org{font:600 13px Inter,sans-serif;color:var(--mute);margin-bottom:4px}
 .cm h3{font-size:16.5px;line-height:1.3;margin:0}
@@ -427,29 +434,29 @@
     <div class="sh"><h2>Professional service</h2><p>Technical committees and peer review</p></div>
     <h3 class="svh">Technical committees and mentoring</h3>
     <div class="svg3">
-      <div class="card cm"><div class="cmh"><span class="tile">EAGE</span><div><h3>Artificial Intelligence Technical Community</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
-      <div class="card cm"><div class="cmh"><span class="tile">EAGE</span><div><h3>Hydrogen and Energy Storage Technical Community</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
-      <div class="card cm"><div class="cmh"><span class="tile">SPE</span><div><h3>Data Science and Engineering Analytics (DSEA) Technical Section</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
+      <div class="card cm"><div class="cmh"><span class="tile timg"><img src="assets/logo-eage.png" alt="EAGE logo"></span><div><h3>Artificial Intelligence Technical Community</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
+      <div class="card cm"><div class="cmh"><span class="tile timg"><img src="assets/logo-eage.png" alt="EAGE logo"></span><div><h3>Hydrogen and Energy Storage Technical Community</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
+      <div class="card cm"><div class="cmh"><span class="tile timg"><img src="assets/logo-spe.png" alt="SPE logo"></span><div><h3>Data Science and Engineering Analytics (DSEA) Technical Section</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
     </div>
     <div class="svg2">
-      <div class="card cm"><div class="cmh"><span class="tile">InterPore</span><div><div class="org">InterPore · Netherlands</div><h3>AI and Machine Learning in Porous Media</h3><div class="since">Mentor · International Society for Porous Media</div></div></div></div>
-      <div class="card cm"><div class="cmh"><span class="tile">InterPore</span><div><div class="org">InterPore2025</div><h3>17th Annual Meeting of the International Society for Porous Media</h3><div class="since">Executive Community Member · Albuquerque, New Mexico, USA · May 2025</div></div></div></div>
+      <div class="card cm"><div class="cmh"><span class="tile timg"><img src="assets/logo-interpore.png" alt="InterPore logo"></span><div><div class="org">InterPore · Netherlands</div><h3>AI and Machine Learning in Porous Media</h3><div class="since">Mentor · International Society for Porous Media</div></div></div></div>
+      <div class="card cm"><div class="cmh"><span class="tile timg"><img src="assets/logo-interpore.png" alt="InterPore logo"></span><div><div class="org">InterPore2025</div><h3>17th Annual Meeting of the International Society for Porous Media</h3><div class="since">Executive Community Member · Albuquerque, New Mexico, USA · May 2025</div></div></div></div>
     </div>
     <div class="rv">
       <div class="card">
         <div style="display:flex;align-items:baseline;gap:12px;margin-bottom:14px"><span class="big">14</span><h3 style="margin:0">journals as scientific reviewer</h3></div>
         <div class="pubh">
-          <div class="pg"><span class="tile">Elsevier</span><div class="tags"><span class="tag">Energy</span><span class="tag">Geoenergy Science and Engineering</span><span class="tag">Petroleum Research</span><span class="tag">Energy Storage</span><span class="tag">Unconventional Resources</span><span class="tag">Petroleum</span></div></div>
-          <div class="pg"><span class="tile">Springer Nature</span><div class="tags"><span class="tag">Scientific Reports</span><span class="tag">Journal of Petroleum Exploration and Production Technology</span><span class="tag">AI and Ethics</span><span class="tag">Hydrogeology Journal</span></div></div>
-          <div class="pg"><span class="tile">SPE</span><div class="tags"><span class="tag">SPE Journal</span></div></div>
-          <div class="pg"><span class="tile">Frontiers</span><div class="tags"><span class="tag">Frontiers in Energy Research</span></div></div>
-          <div class="pg"><span class="tile">Wiley</span><div class="tags"><span class="tag">Geofluids</span></div></div>
+          <div class="pg"><span class="pl2"><img src="assets/logo-elsevier.png" alt="Elsevier logo"></span><div class="tags"><span class="tag">Energy</span><span class="tag">Geoenergy Science and Engineering</span><span class="tag">Petroleum Research</span><span class="tag">Energy Storage</span><span class="tag">Unconventional Resources</span><span class="tag">Petroleum</span></div></div>
+          <div class="pg"><span class="pl2"><img src="assets/logo-springer-nature.png" alt="Springer Nature logo"></span><div class="tags"><span class="tag">Scientific Reports</span><span class="tag">Journal of Petroleum Exploration and Production Technology</span><span class="tag">AI and Ethics</span><span class="tag">Hydrogeology Journal</span></div></div>
+          <div class="pg"><span class="pl2"><img src="assets/logo-spe.png" alt="SPE logo"></span><div class="tags"><span class="tag">SPE Journal</span></div></div>
+          <div class="pg"><span class="pl2"><img src="assets/logo-frontiers.png" alt="Frontiers logo"></span><div class="tags"><span class="tag">Frontiers in Energy Research</span></div></div>
+          <div class="pg"><span class="pl2"><img src="assets/logo-wiley.png" alt="Wiley logo"></span><div class="tags"><span class="tag">Geofluids</span></div></div>
           <div class="pg"><span class="tile">Other</span><div class="tags"><span class="tag">Energy Research and Reviews</span></div></div>
         </div>
       </div>
       <div class="side">
         <div class="card"><div class="cmh"><span class="tile">AGU</span><div><b>Scientific code reviewer</b><p><i>Journal of Geophysical Research: Machine Learning and Computation</i></p></div></div></div>
-        <div class="card"><b>Memberships</b><div class="cmh" style="margin-top:10px;align-items:center"><span class="tile">WPC</span><p>World Petroleum Council, since 2015</p></div><div class="cmh" style="margin-top:10px;align-items:center"><span class="tile">SPE</span><p>Society of Petroleum Engineers, since 2015</p></div></div>
+        <div class="card"><b>Memberships</b><div class="cmh" style="margin-top:10px;align-items:center"><span class="tile timg"><img src="assets/logo-wpc.png" alt="World Petroleum Council logo"></span><p>World Petroleum Council, since 2015</p></div><div class="cmh" style="margin-top:10px;align-items:center"><span class="tile timg"><img src="assets/logo-spe.png" alt="SPE logo"></span><p>Society of Petroleum Engineers, since 2015</p></div></div>
       </div>
     </div>
   </div>
@@ -498,20 +505,24 @@
 const past=[
  ["Jan 2026","Nov 2026","Terra Altai, Houston, Texas, USA","Technical Advisor (AI-Energy) · Senior AI Engineer","Technical advice and AI engineering for energy applications."],
  ["Oct 2025","Oct 2026","Sepas Holding","Chief AI Officer","Defined and executed the group’s AI strategy across fintech, travel, enterprise management and emerging domains; led AI products including intelligent agents, multi-agent systems, conversational AI platforms, copilots and enterprise chatbots, built on large language models, retrieval-augmented generation and agentic workflows; built and managed teams of AI engineers, data scientists and software developers."],
- ["Apr 2024","Oct 2026","DrillAI Company, Dubai, UAE","Chief Technology Officer & Executive Manager · Chief AI Officer, jointly with Sepas Holding · Senior Data Scientist & Senior Machine Learning Engineer · Lead AI Research Scientist","Led the company’s AI and technology strategy and a team of data scientists and machine-learning engineers delivering AI for drilling optimization, production optimization and reservoir engineering; built models for rate-of-penetration optimization and drill-bit selection."],
- ["Aug 2023","Dec 2026","Sharif University of Technology","Postgraduate Researcher · Principal Applied AI Research Engineer","Led the research project Application of Artificial Intelligence and Data Science in Hydrogen and CO₂ Geo-Storage, and developed AI-based software tools for petroleum-industry applications."],
- ["Feb 2023","2026","PEDEC Company","Principal Data Scientist · Senior Data Scientist & Senior Machine Learning Engineer","Developed machine-learning models for optimal well placement and production optimization in a West Karoun oil field, and delivered in-house training for the company’s engineers in Python, MATLAB, artificial intelligence and data science."],
- ["Mar 2023","Sep 2023","Research Institute of Petroleum Industry (RIPI)","Petroleum & AI/ML Engineer","Digital Oil & Gas Fields Implementation in Iran, with Kish Petroleum Engineering Company: developed the smart-field implementation algorithm, led the economic and feasibility analysis, and supervised the research team."],
- ["Jun 2022","Aug 2023","Sahand University of Technology","Principal Applied AI Research Engineer","Applied artificial intelligence to enhanced oil recovery, production optimization and field development, and to energy-transition and energy-storage research."],
- ["Sep 2021","Aug 2022","Innovative Energy Solutions, London, UK","Technical Team Lead · Geo-Energy Engineer & Energy Data Scientist","Led a team of engineers on projects in CCUS, hydrogen storage, geothermal energy and digital oil fields; drove the development of carbon capture and storage solutions in line with UK regulatory and environmental standards, and built a database of UK carbon-storage projects."],
- ["Mar 2020","Aug 2022","World Petroleum Council","Petroleum Engineer","Member of the survey and writing fellowship teams, preparing technical surveys and reports on the global oil and gas industry."],
- ["Aug 2020","Aug 2021","Iran Federation of Oil Industry","Reservoir Data Engineer","Built and managed databases of onshore and offshore oil and gas fields, from data gathering to curation and quality control."],
- ["Sep 2019","Oct 2019","Iranian Offshore Oil Company","Drilling Engineering Intern","Worked on directional-drilling design in Landmark software and wrote technical reports for the drilling engineering department."]
+ ["Apr 2024","Oct 2026","DrillAI Company, Dubai, UAE","Chief Technology Officer & Executive Manager · Chief AI Officer, jointly with Sepas Holding · Senior Data Scientist & Senior Machine Learning Engineer · Lead AI Research Scientist","Led the company’s AI and technology strategy; led a team of data scientists and machine-learning engineers delivering AI for drilling optimization, production optimization and reservoir engineering; built models for rate-of-penetration optimization and drill-bit selection."],
+ ["Aug 2023","Dec 2026","Sharif University of Technology","Postgraduate Researcher · Principal Applied AI Research Engineer","Led the research project Application of Artificial Intelligence and Data Science in Hydrogen and CO₂ Geo-Storage; developed AI-based software tools for petroleum-industry applications."],
+ ["Feb 2023","2026","PEDEC Company","Principal Data Scientist · Senior Data Scientist & Senior Machine Learning Engineer","Developed machine-learning models for optimal well placement and production optimization in a West Karoun oil field; delivered in-house training for the company’s engineers in Python, MATLAB, artificial intelligence and data science."],
+ ["Mar 2023","Sep 2023","Research Institute of Petroleum Industry (RIPI)","Petroleum & AI/ML Engineer","Worked on the Digital Oil & Gas Fields Implementation in Iran project with Kish Petroleum Engineering Company; developed the smart-field implementation algorithm; led the economic and feasibility analysis; supervised the research team."],
+ ["Jun 2022","Aug 2023","Sahand University of Technology","Principal Applied AI Research Engineer","Applied artificial intelligence to enhanced oil recovery, production optimization and field development; contributed AI methods to energy-transition and energy-storage research."],
+ ["Sep 2021","Aug 2022","Innovative Energy Solutions, London, UK","Technical Team Lead · Geo-Energy Engineer & Energy Data Scientist","Led a team of engineers on projects in CCUS, hydrogen storage, geothermal energy and digital oil fields; drove the development of carbon capture and storage solutions in line with UK regulatory and environmental standards; built a database of UK carbon-storage projects."],
+ ["Mar 2020","Aug 2022","World Petroleum Council","Petroleum Engineer","Member of the survey and writing fellowship teams; prepared technical surveys and reports on the global oil and gas industry."],
+ ["Aug 2020","Aug 2021","Iran Federation of Oil Industry","Reservoir Data Engineer","Built and managed databases of onshore and offshore oil and gas fields; handled data gathering, curation and quality control."],
+ ["Sep 2019","Oct 2019","Iranian Offshore Oil Company","Drilling Engineering Intern","Worked on directional-drilling design in Landmark software; wrote technical reports for the drilling engineering department."]
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const tiles={"Terra Altai, Houston, Texas, USA":"Terra Altai","Sepas Holding":"Sepas","DrillAI Company, Dubai, UAE":"DrillAI","Sharif University of Technology":"Sharif","PEDEC Company":"PEDEC","Research Institute of Petroleum Industry (RIPI)":"RIPI","Sahand University of Technology":"Sahand","Innovative Energy Solutions, London, UK":"IES","World Petroleum Council":"WPC","Iran Federation of Oil Industry":"IFOI","Iranian Offshore Oil Company":"IOOC"};
-document.getElementById('past').innerHTML=past.map(([a,b,o,r,t])=>`<div class="job"><div class="when"><b>${esc(a)} –</b><span>${esc(b)}</span></div><div class="card"><div class="jh"><span class="jt">${esc(tiles[o]||o.slice(0,4))}</span><div><h3>${esc(o)}</h3></div></div><div class="roles">${r.split(' · ').map(x=>`<span class="role-chip">${esc(x)}</span>`).join('')}</div><p>${esc(t)}</p></div></div>`).join('');
+const cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
+const bul=t=>{const p=t.split(/;\s+|:\s+(?=[a-z])/);return `<ul class="jb">${p.map(x=>`<li>${esc(cap(x.replace(/\.$/,'')))}</li>`).join('')}</ul>`};
+document.getElementById('past').innerHTML=past.map(([a,b,o,r,t])=>`<div class="job"><div class="when"><b>${esc(a)} –</b><span>${esc(b)}</span></div><div class="card"><div class="jh"><span class="jt">${esc(tiles[o]||o.slice(0,4))}</span><div><h3>${esc(o)}</h3></div></div><div class="roles">${r.split(' · ').map(x=>`<span class="role-chip">${esc(x)}</span>`).join('')}</div>${bul(t)}</div></div>`).join('');
 document.getElementById('pastn').textContent=past.length;
+const logos={"Sharif":["logo-sharif.png","Sharif University of Technology"],"Terra Altai":["logo-terra-altai.png","Terra Altai"],"Sepas":["logo-sepas.png","Sepas Holding"],"DrillAI":["logo-drillai.png","DrillAI"],"Sahand":["logo-sahand.png","Sahand University of Technology"],"WPC":["logo-wpc.png","World Petroleum Council"],"IFOI":["logo-ifoi.png","Iran Federation of Oil Industry"],"RIPI":["logo-ripi.png","Research Institute of Petroleum Industry"],"PEDEC":["logo-pedec.png","PEDEC"],"IOOC":["logo-iooc.png","Iranian Offshore Oil Company"]};
+document.querySelectorAll('#past .jt').forEach(t=>{const l=logos[t.textContent];if(l){t.classList.add('logo');t.innerHTML=`<img src="assets/${l[0]}" alt="${l[1]} logo">`}});
 document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.rp').forEach(r=>{r.hidden=!(b.dataset.p==='all'||r.dataset.c===b.dataset.p)})}));
 }
 </script>

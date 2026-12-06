@@ -34,7 +34,7 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 .sh{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:34px;padding-bottom:18px;border-bottom:1px solid var(--line)}
 .sh::after{content:"";position:absolute;left:0;bottom:-1px;width:72px;height:2px;border-radius:2px;background:var(--acc)}
 .sh h2{font-size:clamp(30px,3.6vw,42px);letter-spacing:-.01em}
-.sh>p{display:inline-flex;align-items:center;gap:10px;margin:0;padding:7px 14px 7px 12px;border-radius:999px;font-size:14.5px;font-weight:500;color:var(--ink);background:color-mix(in srgb,var(--acc) 10%,var(--card));border:1px solid color-mix(in srgb,var(--acc) 30%,var(--line))}
+.sh>p{display:inline-flex;align-items:center;gap:10px;margin:0;padding:9px 18px 9px 14px;border-radius:999px;font:500 15px/1.2 Sora,Inter,sans-serif;letter-spacing:.01em;color:var(--ink);background:color-mix(in srgb,var(--acc) 10%,var(--card));border:1px solid color-mix(in srgb,var(--acc) 30%,var(--line))}
 .sh>p::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 22%,transparent)}
 .sh>p a{color:var(--acc)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
