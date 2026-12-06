@@ -21,9 +21,9 @@
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><path d="M22 6V12M22 52V58M6 22H12M52 22H58M32 6V12M32 52V58M6 32H12M52 32H58M42 6V12M42 52V58M6 42H12M52 42H58" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="12" y="12" width="40" height="40" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><text x="32" y="40.5" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="21" fill="currentColor">AI</text></svg><span>Matin Shahin</span></a>
+    <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" fill-opacity=".07"/><circle cx="32" cy="32" r="24" fill="currentColor" fill-opacity=".07"/><path d="M24 4V9M24 55V60M4 24H9M55 24H60M32 4V9M32 55V60M4 32H9M55 32H60M40 4V9M40 55V60M4 40H9M55 40H60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="9" y="9" width="46" height="46" rx="10" fill="var(--bg,#0c1214)" stroke="currentColor" stroke-width="2.4"/><rect x="12.5" y="12.5" width="39" height="39" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><text x="32" y="39.6" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="19" fill="currentColor">AI</text></svg><span>Matin Shahin</span></a>
     <div class="links">
-      <a href="index.html" aria-current="page">Home</a><a href="#experience">Experience</a><a href="publications.html">Publications</a><a href="#projects">Projects</a><a href="courses.html">AI Courses</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
+      <a href="index.html" aria-current="page">Home</a><a href="#experience">Experience</a><a href="publications.html">Publications</a><a href="#projects">Projects</a><a href="#articles">Articles</a><a href="courses.html">AI Courses</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
     </div>
     <button class="tbtn" id="theme" type="button" aria-label="Switch between dark and light theme" title="Dark / light"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   </div>
@@ -32,7 +32,11 @@
 <style>
 .hero{position:relative;padding:clamp(40px,7vw,96px) 0 clamp(40px,6vw,72px);overflow:hidden}
 .contour{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.contour g{fill:none;stroke:var(--acc);stroke-width:1;opacity:.13}
+.contour .ed path{fill:none;stroke:var(--acc);stroke-width:1;opacity:.16}
+.contour .nd circle{fill:var(--acc);opacity:.32}
+.contour .nd circle.hot{opacity:.75;filter:drop-shadow(0 0 6px var(--acc))}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 30% 45%,var(--bg) 35%,transparent 80%);pointer-events:none}
+.hero>.wrap{position:relative;z-index:1}
 .hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:clamp(28px,5vw,72px);align-items:center}
 .kick{display:flex;align-items:center;gap:16px;margin-bottom:18px}
 .kick .aichip{flex:none;width:64px;height:64px;color:var(--acc);filter:drop-shadow(0 0 16px color-mix(in srgb,var(--acc) 50%,transparent))}
@@ -41,26 +45,27 @@
 .role{margin:18px 0 0;font-size:clamp(16px,1.9vw,19px);line-height:1.55}
 .role span{color:var(--acc);padding:0 2px;opacity:.8}
 .role b{font-weight:500;white-space:nowrap}
+.hb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:560px}@media(max-width:420px){.hb{grid-template-columns:repeat(2,minmax(0,1fr))}}.hb .btn{justify-content:center}
 .intro{color:var(--mute);max-width:60ch;margin:18px 0 24px}
 .photo{position:relative;display:flex;flex-direction:column;align-items:center}
 .photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:1px solid var(--line);box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 10%,transparent),0 30px 70px -30px rgba(0,0,0,.6)}
 @media(max-width:760px){.hgrid{grid-template-columns:1fr}.photo{max-width:200px;order:-1}}
 </style>
 <header class="hero" id="top">
-  <svg class="contour" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g><path d="M892 250 L893 253 L892 256 L890 259 L888 262 L884 264 L881 265 L878 267 L874 268 L871 269 L867 270 L864 271 L860 271 L856 270 L853 270 L849 269 L846 268 L842 268 L838 266 L834 265 L832 262 L830 259 L829 256 L830 253 L831 250 L832 247 L833 245 L834 242 L835 239 L836 237 L838 234 L841 232 L845 230 L848 229 L852 228 L856 228 L860 228 L864 228 L868 228 L871 229 L875 231 L877 233 L880 235 L881 238 L883 240 L885 242 L888 244 L890 247Z"/><path d="M926 250 L927 256 L924 263 L920 268 L914 273 L908 277 L901 281 L895 284 L889 287 L882 289 L875 291 L867 292 L860 291 L853 291 L846 290 L838 289 L830 288 L822 286 L815 283 L809 279 L804 274 L802 268 L802 261 L804 255 L805 250 L806 245 L806 239 L807 234 L808 228 L811 222 L816 217 L822 213 L829 210 L837 208 L844 207 L852 206 L860 205 L868 205 L876 207 L882 210 L888 214 L893 218 L897 223 L901 226 L906 230 L912 234 L918 238 L923 244Z"/><path d="M960 250 L959 260 L953 269 L946 276 L938 283 L930 290 L922 296 L913 302 L904 306 L893 310 L882 312 L871 312 L860 312 L849 312 L838 311 L826 311 L814 309 L802 306 L792 301 L784 293 L780 284 L779 275 L780 266 L780 258 L780 250 L779 242 L777 234 L777 224 L779 215 L784 207 L792 200 L802 194 L813 190 L824 186 L836 184 L848 182 L860 181 L872 183 L883 187 L892 192 L900 199 L907 205 L914 210 L922 215 L932 219 L942 225 L951 232 L958 240Z"/><path d="M991 250 L986 262 L979 274 L970 284 L961 293 L953 303 L943 312 L932 320 L919 326 L905 330 L890 332 L875 333 L860 334 L845 335 L829 336 L812 336 L796 333 L781 326 L770 317 L764 305 L761 292 L760 281 L760 270 L758 260 L754 250 L749 239 L746 227 L745 215 L750 203 L758 192 L770 183 L783 175 L797 169 L812 163 L827 159 L844 157 L860 158 L876 162 L889 169 L901 177 L911 185 L921 191 L932 196 L946 201 L961 207 L975 215 L985 225 L991 237Z"/><path d="M1016 250 L1009 265 L1001 278 L993 291 L985 303 L976 316 L964 327 L950 337 L934 345 L916 350 L897 353 L879 356 L860 360 L840 363 L818 365 L797 363 L777 356 L762 345 L752 330 L748 314 L746 299 L744 286 L740 274 L732 262 L724 250 L716 236 L713 221 L715 205 L722 191 L734 178 L748 167 L763 156 L780 147 L798 139 L818 134 L839 133 L860 137 L879 144 L895 153 L909 162 L923 169 L938 175 L955 179 L975 185 L994 193 L1009 204 L1018 219 L1020 234Z"/><path d="M1036 250 L1029 266 L1022 282 L1015 298 L1008 313 L998 329 L984 342 L967 353 L947 362 L927 369 L906 376 L884 383 L860 391 L834 396 L807 396 L782 390 L761 377 L747 359 L739 340 L735 321 L731 305 L725 292 L714 279 L702 265 L690 250 L683 233 L681 215 L687 197 L697 180 L711 165 L726 151 L743 137 L762 125 L785 116 L810 111 L836 113 L860 119 L882 128 L901 138 L919 145 L938 150 L960 153 L984 158 L1008 166 L1028 178 L1041 194 L1046 213 L1043 232Z"/><path d="M1054 250 L1048 268 L1044 287 L1039 305 L1031 323 L1019 340 L1002 355 L981 367 L960 379 L938 390 L915 403 L889 415 L860 425 L828 429 L797 425 L769 412 L749 393 L736 370 L728 348 L721 329 L712 313 L699 300 L682 285 L666 269 L654 250 L650 230 L653 209 L662 189 L674 170 L688 152 L703 134 L723 117 L746 104 L773 95 L803 93 L833 97 L860 105 L884 114 L907 120 L931 123 L958 124 L988 126 L1018 133 L1044 146 L1061 164 L1069 186 L1068 209 L1061 230Z"/><path d="M1074 250 L1072 271 L1069 291 L1063 312 L1052 332 L1036 350 L1016 366 L996 381 L975 397 L952 415 L926 434 L896 450 L860 460 L823 460 L788 449 L760 428 L741 403 L727 378 L716 357 L702 340 L685 325 L663 310 L643 293 L627 273 L620 250 L620 227 L628 204 L638 182 L650 160 L664 138 L681 117 L704 99 L732 86 L765 80 L799 82 L831 87 L860 93 L887 96 L916 95 L948 92 L984 91 L1021 95 L1053 107 L1076 127 L1088 152 L1090 179 L1085 205 L1079 229Z"/><path d="M1100 250 L1099 273 L1095 297 L1085 319 L1069 339 L1050 358 L1031 376 L1012 397 L992 420 L969 445 L939 468 L902 485 L860 490 L819 482 L783 462 L756 437 L735 410 L717 388 L698 370 L674 356 L647 341 L621 323 L600 302 L589 276 L587 250 L593 224 L602 199 L612 174 L624 149 L639 124 L660 102 L689 85 L724 76 L761 73 L797 76 L830 78 L860 78 L892 72 L928 62 L969 55 L1013 54 L1053 64 L1084 84 L1102 112 L1109 144 L1108 174 L1104 202 L1101 227Z"/><path d="M1131 250 L1129 276 L1120 302 L1104 325 L1085 346 L1066 367 L1050 390 L1034 418 L1014 448 L987 478 L951 501 L906 512 L860 508 L817 491 L782 466 L753 440 L729 418 L702 402 L672 390 L637 377 L603 360 L575 337 L558 310 L553 280 L556 250 L563 221 L572 193 L581 165 L595 137 L615 111 L645 91 L682 78 L722 73 L761 72 L796 72 L827 66 L860 54 L898 38 L942 22 L992 15 L1040 19 L1080 38 L1107 67 L1121 102 L1125 136 L1126 168 L1127 197 L1130 224Z"/><path d="M1165 250 L1158 279 L1143 306 L1123 331 L1105 355 L1090 381 L1077 411 L1062 445 L1039 480 L1005 509 L959 525 L909 526 L860 512 L818 489 L782 465 L751 445 L718 432 L680 424 L637 415 L594 401 L557 379 L532 351 L520 317 L518 283 L522 250 L528 218 L535 185 L547 154 L567 125 L597 101 L637 85 L681 78 L724 75 L760 72 L792 62 L823 45 L860 20 L905 -4 L958 -20 L1012 -22 L1061 -7 L1097 21 L1121 57 L1134 94 L1142 129 L1150 161 L1158 191 L1165 220Z"/><path d="M1198 250 L1185 282 L1166 311 L1148 338 L1135 368 L1126 401 L1115 439 L1096 478 L1064 511 L1018 532 L963 536 L909 524 L860 503 L819 481 L782 465 L744 457 L701 455 L650 452 L598 444 L552 425 L517 397 L495 362 L485 324 L482 287 L482 250 L485 213 L493 177 L512 143 L544 115 L588 96 L638 85 L685 81 L724 76 L756 64 L785 41 L817 10 L860 -22 L913 -47 L971 -57 L1026 -48 L1072 -22 L1106 13 L1129 51 L1147 87 L1163 120 L1180 152 L1195 184 L1202 217Z"/><path d="M1227 250 L1212 284 L1197 317 L1187 350 L1181 387 L1175 429 L1160 472 L1129 510 L1082 535 L1023 542 L962 532 L906 512 L860 490 L820 476 L779 473 L732 478 L678 484 L619 483 L563 470 L517 445 L484 411 L463 372 L450 331 L440 291 L434 250 L437 209 L452 169 L485 135 L532 110 L588 95 L641 88 L685 81 L717 67 L743 41 L771 5 L809 -34 L860 -67 L919 -84 L980 -80 L1033 -59 L1075 -26 L1108 11 L1135 46 L1162 78 L1190 109 L1214 141 L1230 176 L1235 213Z"/><path d="M218 520 L217 524 L215 527 L213 530 L210 533 L207 536 L205 538 L201 541 L197 542 L193 544 L189 544 L184 545 L180 545 L176 545 L171 545 L166 545 L161 544 L157 542 L154 540 L151 536 L150 533 L150 529 L149 526 L149 523 L148 520 L147 517 L146 513 L147 510 L148 506 L150 503 L154 500 L157 498 L162 496 L166 495 L170 494 L175 493 L180 493 L185 494 L189 496 L192 498 L196 500 L199 502 L202 504 L205 506 L209 507 L213 510 L216 513 L218 516Z"/><path d="M253 520 L250 527 L247 533 L243 539 L239 545 L235 551 L229 557 L223 561 L215 565 L206 567 L198 569 L189 571 L180 572 L171 573 L161 573 L151 572 L142 569 L134 564 L129 558 L126 551 L124 544 L123 538 L121 532 L118 526 L114 520 L112 513 L111 506 L112 499 L116 493 L121 487 L128 481 L135 476 L143 472 L151 469 L161 466 L170 466 L180 467 L189 470 L197 473 L204 477 L211 480 L218 483 L226 486 L235 489 L243 493 L249 499 L253 505 L254 513Z"/><path d="M283 520 L280 530 L277 539 L273 549 L268 558 L262 567 L254 574 L243 581 L232 586 L220 591 L207 595 L194 599 L180 603 L165 605 L150 604 L135 600 L123 593 L115 583 L109 573 L104 563 L100 554 L95 546 L89 538 L83 529 L78 520 L75 510 L76 499 L79 489 L86 480 L93 471 L102 462 L112 454 L124 448 L137 443 L151 440 L166 441 L180 443 L193 447 L205 451 L216 455 L228 458 L241 461 L255 464 L268 470 L278 478 L284 488 L287 499 L286 510Z"/><path d="M312 520 L310 533 L308 545 L304 558 L297 570 L288 581 L276 591 L262 600 L248 608 L234 616 L218 624 L200 631 L180 636 L159 636 L139 632 L122 624 L108 612 L98 600 L89 587 L81 576 L72 566 L62 556 L52 545 L44 533 L39 520 L39 506 L42 493 L48 480 L56 467 L65 455 L76 443 L90 433 L106 424 L124 419 L143 418 L162 419 L180 422 L197 425 L214 427 L231 429 L250 430 L269 434 L287 441 L301 451 L311 464 L316 478 L316 493 L315 507Z"/><path d="M344 520 L343 536 L340 552 L333 567 L324 581 L311 594 L297 607 L282 619 L267 631 L249 644 L229 655 L206 664 L180 667 L154 664 L131 656 L111 643 L95 629 L81 616 L67 603 L53 592 L37 581 L23 568 L11 553 L4 537 L2 520 L5 503 L10 486 L17 470 L26 454 L37 439 L51 425 L69 413 L90 405 L113 401 L137 400 L159 400 L180 400 L201 399 L224 398 L249 397 L274 399 L298 406 L318 418 L332 434 L340 452 L343 470 L344 487 L344 504Z"/><path d="M380 520 L378 539 L372 558 L362 576 L349 592 L335 608 L320 624 L305 641 L288 658 L266 674 L240 686 L211 693 L180 692 L151 684 L125 672 L102 659 L82 646 L61 635 L40 624 L18 612 L-2 598 L-19 581 L-29 562 L-34 541 L-34 520 L-30 500 L-24 480 L-16 460 L-6 441 L9 423 L29 408 L53 397 L79 390 L105 386 L131 383 L155 380 L180 374 L207 368 L237 363 L268 363 L298 368 L324 381 L344 398 L358 419 L366 441 L371 461 L375 481 L378 501Z"/></g></svg>
+  <svg class="contour" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="ed"><path d="M1017 0L948 81M113 194L20 172M422 438L378 537M84 490L96 409M1062 135L1128 126M689 555L687 400M972 444L884 576M549 178L632 186M1187 136L1199 48M290 19L332 108M1199 48L1139 55M543 358L446 290M1017 0L950 12M84 490L46 616M543 358L597 393M1016 247L996 152M399 617L378 537M934 173L996 152M356 47L332 108M1128 126L1139 55M1092 301L1025 411M185 581L46 616M113 194L168 22M399 617L435 570M435 570L378 537M1025 411L1173 344M1179 617L1165 514M972 444L922 312M844 508L969 613M768 320L788 442M1070 209L996 152M1092 449L1173 344M972 444L1092 449M1187 136L1128 126M972 444L969 613M549 178L477 47M274 358L163 318M844 508L737 484M1062 135L996 152M1025 411L1092 449M996 152L948 81M543 358L422 438M687 400L737 484M256 576L262 639M238 276L163 318M850 365L922 312M477 47L356 47M950 12L822 11M597 393L643 322M113 194L99 282M934 173L948 81M113 194L73 113M399 617L336 587M1165 514L1173 344M845 164L948 81M1016 247L922 312M739 101L699 156M934 173L922 312M13 302L99 282M84 490L26 407M26 407L13 302M634 38L543 48M699 156L619 256M336 587L378 537M1016 247L1070 209M336 587L256 576M20 172L73 113M549 178L619 256M529 539L422 438M1165 514L1092 449M1187 136L1139 55M768 320L687 400M549 178L543 48M1128 126L1199 48M290 19L168 22M687 400L643 322M1092 301L1173 344M185 581L256 576M185 581L262 639M1016 247L1092 301M972 444L1025 411M20 172L13 302M689 555L788 442M96 409L163 318M950 12L948 81M1062 135L1070 209M739 101L845 164M332 108L374 244M26 407L96 409M788 442L737 484M477 47L543 48M699 156L632 186M1017 0L1139 55M290 19L356 47M1092 301L1070 209M336 587L262 639M634 38L699 156M788 442L844 508M884 576L969 613M238 276L99 282M948 81L822 11M446 290L374 244M687 400L597 393M739 101L634 38M435 570L422 438M739 101L822 11M768 320L850 365M84 490L105 597M689 555L737 484M529 539L378 537M543 358L643 322M643 322L619 256M274 358L238 276M1179 617L1092 449M788 442L850 365M274 358L374 244M632 186L619 256M73 113L168 22M934 173L845 164M163 318L99 282M46 616L105 597M529 539L435 570M884 576L844 508M185 581L105 597M238 276L374 244M446 290L422 438"/></g><g class="nd"><circle cx="543" cy="358" r="2.4"/><circle cx="113" cy="194" r="2.4"/><circle cx="972" cy="444" r="2.4"/><circle cx="1179" cy="617" r="2.4"/><circle cx="739" cy="101" r="2.4"/><circle cx="634" cy="38" r="2.4"/><circle cx="290" cy="19" r="2.4"/><circle cx="529" cy="539" r="2.4"/><circle cx="768" cy="320" r="2.4"/><circle cx="549" cy="178" r="4.2" class="hot"/><circle cx="84" cy="490" r="2.4"/><circle cx="1016" cy="247" r="4.2" class="hot"/><circle cx="1017" cy="0" r="2.4"/><circle cx="1092" cy="301" r="4.2" class="hot"/><circle cx="477" cy="47" r="2.4"/><circle cx="934" cy="173" r="2.4"/><circle cx="399" cy="617" r="2.4"/><circle cx="1165" cy="514" r="2.4"/><circle cx="1062" cy="135" r="2.4"/><circle cx="1025" cy="411" r="2.4"/><circle cx="1187" cy="136" r="2.4"/><circle cx="356" cy="47" r="2.4"/><circle cx="699" cy="156" r="2.4"/><circle cx="446" cy="290" r="2.4"/><circle cx="689" cy="555" r="2.4"/><circle cx="185" cy="581" r="2.4"/><circle cx="1128" cy="126" r="4.2" class="hot"/><circle cx="46" cy="616" r="2.4"/><circle cx="845" cy="164" r="2.4"/><circle cx="274" cy="358" r="2.4"/><circle cx="336" cy="587" r="2.4"/><circle cx="20" cy="172" r="2.4"/><circle cx="73" cy="113" r="2.4"/><circle cx="435" cy="570" r="4.2" class="hot"/><circle cx="788" cy="442" r="2.4"/><circle cx="168" cy="22" r="2.4"/><circle cx="1092" cy="449" r="4.2" class="hot"/><circle cx="26" cy="407" r="2.4"/><circle cx="1199" cy="48" r="2.4"/><circle cx="884" cy="576" r="2.4"/><circle cx="844" cy="508" r="4.2" class="hot"/><circle cx="422" cy="438" r="4.2" class="hot"/><circle cx="687" cy="400" r="2.4"/><circle cx="96" cy="409" r="4.2" class="hot"/><circle cx="597" cy="393" r="2.4"/><circle cx="1070" cy="209" r="2.4"/><circle cx="238" cy="276" r="4.2" class="hot"/><circle cx="163" cy="318" r="2.4"/><circle cx="332" cy="108" r="2.4"/><circle cx="378" cy="537" r="4.2" class="hot"/><circle cx="543" cy="48" r="2.4"/><circle cx="850" cy="365" r="2.4"/><circle cx="950" cy="12" r="2.4"/><circle cx="996" cy="152" r="2.4"/><circle cx="969" cy="613" r="2.4"/><circle cx="13" cy="302" r="2.4"/><circle cx="737" cy="484" r="2.4"/><circle cx="105" cy="597" r="2.4"/><circle cx="256" cy="576" r="4.2" class="hot"/><circle cx="1173" cy="344" r="2.4"/><circle cx="99" cy="282" r="2.4"/><circle cx="922" cy="312" r="2.4"/><circle cx="1139" cy="55" r="2.4"/><circle cx="632" cy="186" r="2.4"/><circle cx="374" cy="244" r="4.2" class="hot"/><circle cx="643" cy="322" r="2.4"/><circle cx="619" cy="256" r="2.4"/><circle cx="262" cy="639" r="4.2" class="hot"/><circle cx="948" cy="81" r="2.4"/><circle cx="822" cy="11" r="2.4"/></g></svg>
   <div class="wrap hgrid">
     <div>
-      <div class="kick"><svg class="aichip" viewBox="0 0 64 64" width="76" height="76" aria-hidden="true"><path d="M22 6V12M22 52V58M6 22H12M52 22H58M32 6V12M32 52V58M6 32H12M52 32H58M42 6V12M42 52V58M6 42H12M52 42H58" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="12" y="12" width="40" height="40" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><text x="32" y="40.5" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="21" fill="currentColor">AI</text></svg><div class="kicker">Artificial intelligence for geo-energy and the energy transition</div></div>
+      <div class="kick"><svg class="aichip" viewBox="0 0 64 64" width="76" height="76" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" fill-opacity=".07"/><circle cx="32" cy="32" r="24" fill="currentColor" fill-opacity=".07"/><path d="M24 4V9M24 55V60M4 24H9M55 24H60M32 4V9M32 55V60M4 32H9M55 32H60M40 4V9M40 55V60M4 40H9M55 40H60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="9" y="9" width="46" height="46" rx="10" fill="var(--bg,#0c1214)" stroke="currentColor" stroke-width="2.4"/><rect x="12.5" y="12.5" width="39" height="39" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><text x="32" y="39.6" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="19" fill="currentColor">AI</text></svg><div class="kicker">Artificial intelligence for geo-energy and the energy transition</div></div>
       <h1>Matin Shahin</h1>
       <p class="role"><b>AI Entrepreneur</b>&nbsp;<span>|</span> <b>Chief Executive Officer</b>&nbsp;<span>|</span> <b>Chief Technology Officer</b>&nbsp;<span>|</span> <b>Principal Applied AI Research Scientist</b>&nbsp;<span>|</span> <b>Senior Machine Learning Engineer</b>&nbsp;<span>|</span> <b>Senior Geoenergy Researcher</b></p>
       <p class="intro">Matin combines physics and artificial intelligence to model flow in porous media and turn subsurface data into better engineering decisions for reservoir engineering and simulation, oil and gas production, drilling, carbon and hydrogen storage and geothermal energy, across research, industry and technology ventures.</p>
-      <div class="btns">
+      <div class="btns hb">
         <a class="btn pri" href="mailto:Matin.shahin97@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+        <a class="btn" href="https://orcid.org/0000-0002-0363-7854">ORCID</a>
         <a class="btn" href="https://www.linkedin.com/in/matinshahin/">LinkedIn</a>
         <a class="btn" href="https://scholar.google.com/citations?user=2u84XQsAAAAJ&amp;hl=en">Google Scholar</a>
-        <a class="btn" href="https://www.researchgate.net/profile/Matin-Shahin">ResearchGate</a>
-        <a class="btn" href="https://orcid.org/0000-0002-0363-7854">ORCID</a>
         <a class="btn" href="https://github.com/MatinShahin">GitHub</a>
+        <a class="btn" href="https://www.researchgate.net/profile/Matin-Shahin">ResearchGate</a>
       </div>
     </div>
     <div class="photo"><img src="assets/matin-shahin.jpg" alt="Portrait of Matin Shahin" width="480" height="480"></div>
@@ -68,45 +73,53 @@
 </header>
 
 <style>
-.rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.award .poster{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin-bottom:18px}
+.rec{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center}
+.jwrap{grid-column:1/-1}
+.rec .poster{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
 .award .lbl{color:var(--acc);font-weight:600;font-size:15px}
-.award h2{font-size:clamp(30px,4vw,44px);margin:6px 0 10px}
+.award h2{font-size:clamp(26px,2.6vw,34px);margin:6px 0 14px}
+.award p{font-size:17px}
 .award p{margin:0;color:var(--mute)}
-.jr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.jr a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink)}
+.jr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.jr a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);font-size:15px;min-height:64px}
 .jr a:hover{border-color:var(--acc);text-decoration:none}
 .jr i{font-style:italic;line-height:1.3}
 .jr .if{flex:none;font-size:14px;padding:4px 9px}
-.jrh{font-size:14px;color:var(--mute);margin-bottom:10px}
+.jrh{display:flex;align-items:center;gap:14px;margin:8px 0 16px}
+.jri{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line))}
+.jrh b{display:block;font:600 clamp(18px,1.8vw,22px) Sora,sans-serif;color:var(--ink)}
+.jrh span:not(.jri){color:var(--mute);font-size:14px}
 @media(max-width:860px){.rec{grid-template-columns:1fr}}
-@media(max-width:480px){.jr{grid-template-columns:1fr}}
+@media(max-width:900px){.jr{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.jr{grid-template-columns:1fr}}
 </style>
 <section class="sec alt" aria-label="Recognition">
   <div class="wrap rec">
+    <img class="poster" src="assets/award-wpc-2026.jpg" alt="WPC Energy Excellence Awards 2026 winner announcement" width="1350" height="744">
     <div class="award">
-      <img class="poster" src="assets/award-wpc-2026.jpg" alt="WPC Energy Excellence Awards 2026 winner announcement" width="1350" height="744">
       <div class="lbl">World Rank First</div>
       <h2>WPC Energy Excellence Awards 2026</h2>
       <p>Winner at the 25th WPC Energy Congress in Riyadh, in the Technological Development category, for <i>From Data to Value: AI-Driven Well Performance and Well Placement Optimization: A Case Study in a Giant Carbonate Oil Field in the Middle East</i>.</p>
     </div>
-    <div>
-      <div class="jrh">Research published in</div>
-      <div class="jr">
-        <a href="https://doi.org/10.1016/j.apenergy.2025.126816"><i>Applied Energy</i><span class="if">IF 12.2</span></a>
-        <a href="https://doi.org/10.1016/j.ijhydene.2025.01.066"><i>International Journal of Hydrogen Energy</i><span class="if">IF 9.2</span></a>
-        <a href="https://doi.org/10.1016/j.fuel.2024.134000"><i>Fuel</i><span class="if">IF 7.8</span></a>
-        <a href="https://doi.org/10.1038/s41598-025-33771-4"><i>Scientific Reports</i><span class="if">IF 4.9</span></a>
-      </div>
+    <div class="jwrap">
+        <div class="jrh"><span class="jri"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h6M8 11h6"/></svg></span><div><b>Research published in leading journals</b><span>Journal Impact Factor, Clarivate JCR 2025</span></div></div>
+        <div class="jr">
+          <a href="https://doi.org/10.1016/j.apenergy.2025.126816"><i>Applied Energy</i><span class="if">IF 12.2</span></a>
+          <a href="https://doi.org/10.1016/j.ijhydene.2025.01.066"><i>International Journal of Hydrogen Energy</i><span class="if">IF 9.2</span></a>
+          <a href="https://doi.org/10.1016/j.fuel.2024.134000"><i>Fuel</i><span class="if">IF 7.8</span></a>
+          <a href="https://doi.org/10.1038/s41598-025-33771-4"><i>Scientific Reports</i><span class="if">IF 4.9</span></a>
+        </div>
     </div>
   </div>
 </section>
 
 <style>
 .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.lead{font-size:18px;margin:0 0 14px}
+.lead{margin:0 0 14px}
+#about .cols p{font-size:16.5px;line-height:1.75;color:var(--ink);opacity:.86;margin:0 0 14px}
+#about .cols p,#about .vision{text-align:justify}
 .vision{margin:22px 0 0;padding:16px 20px;border-left:3px solid var(--acc);background:var(--card);border-radius:0 12px 12px 0}
-.ints{display:grid;gap:14px;align-content:start}
+.ints{display:grid;gap:14px;align-content:start;margin-top:104px}
+@media(max-width:820px){.ints{margin-top:0}}
 .ich{display:flex;align-items:center;gap:10px}.ich .ic{flex:none;color:var(--acc)}
 @media(max-width:820px){.cols{grid-template-columns:1fr}}
 </style>
@@ -120,7 +133,7 @@
       <div class="vision"><b>Vision:</b> to contribute equally to scientific advancement and technology entrepreneurship, bridging academia and industry to develop impactful engineering and AI solutions.</div>
     </div>
     <div class="ints" aria-label="Research interests">
-      <div class="card"><h3 class="ich"><svg class="ic" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M22 6V12M22 52V58M6 22H12M52 22H58M32 6V12M32 52V58M6 32H12M52 32H58M42 6V12M42 52V58M6 42H12M52 42H58" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="12" y="12" width="40" height="40" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><text x="32" y="40.5" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="21" fill="currentColor">AI</text></svg>AI and data</h3><div class="tags"><span class="tag">Machine learning</span><span class="tag">Deep learning</span><span class="tag">Physics-informed machine learning</span><span class="tag">Large language models</span><span class="tag">Generative AI</span><span class="tag">AI agents and agentic systems</span><span class="tag">Smart proxy and surrogate models</span><span class="tag">Top-down reservoir modeling</span><span class="tag">Digital twins</span><span class="tag">Uncertainty quantification</span><span class="tag">Optimization</span><span class="tag">Natural language processing</span></div></div>
+      <div class="card"><h3 class="ich"><svg class="ic" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" fill-opacity=".07"/><circle cx="32" cy="32" r="24" fill="currentColor" fill-opacity=".07"/><path d="M24 4V9M24 55V60M4 24H9M55 24H60M32 4V9M32 55V60M4 32H9M55 32H60M40 4V9M40 55V60M4 40H9M55 40H60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="9" y="9" width="46" height="46" rx="10" fill="var(--bg,#0c1214)" stroke="currentColor" stroke-width="2.4"/><rect x="12.5" y="12.5" width="39" height="39" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><text x="32" y="39.6" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="19" fill="currentColor">AI</text></svg>AI and data</h3><div class="tags"><span class="tag">Machine learning</span><span class="tag">Deep learning</span><span class="tag">Physics-informed machine learning</span><span class="tag">Large language models</span><span class="tag">Generative AI</span><span class="tag">AI agents and agentic systems</span><span class="tag">Smart proxy and surrogate models</span><span class="tag">Top-down reservoir modeling</span><span class="tag">Digital twins</span><span class="tag">Uncertainty quantification</span><span class="tag">Optimization</span><span class="tag">Natural language processing</span></div></div>
       <div class="card"><h3>Geo-energy</h3><div class="tags"><span class="tag">Reservoir engineering</span><span class="tag">Production optimization</span><span class="tag">Well placement</span><span class="tag">Drilling optimization</span><span class="tag">Reservoir simulation</span><span class="tag">Enhanced oil recovery</span><span class="tag">Pore-scale modeling</span></div></div>
       <div class="card"><h3>Energy transition</h3><div class="tags"><span class="tag">Carbon capture and storage</span><span class="tag">Underground hydrogen storage</span><span class="tag">Geothermal energy</span><span class="tag">Digital oil and gas fields</span></div></div>
     </div>
@@ -141,62 +154,80 @@
       <li><time>Dec 2026</time><div>Released <a href="https://matinshahin.github.io/subsurface-visual-lab/">Subsurface Visual Lab v1.1</a>, sixteen open-source interactive simulators for drilling, production, storage and geophysics.</div></li>
       <li><time>Dec 2026</time><div>Delivered the <b>AI in Oil &amp; Gas</b> course, Parts I and II, for the National Iranian South Oil Company (NISOC).</div></li>
       <li><time>Nov 2026</time><div>Invited as a <b>Guest Lecturer</b> at Sharif University of Technology.</div></li>
+      <li><time>Oct 2026</time><div>Invited talk at <b>Energy China Forum 2026</b> in Shanghai on AI-driven production forecasting and well placement optimization in a giant Middle Eastern carbonate field.</div></li>
       <li><time>Oct 2026</time><div><b>World Rank First:</b> won the <b>WPC Energy Excellence Awards 2026</b> at the 25th WPC Energy Congress in Riyadh.</div></li>
       <li><time>Aug 2026</time><div>Co-founded the <b>Geoenergy Engineering Research Lab (GERL)</b>, an independent research community for CCUS, hydrogen storage, geothermal energy and AI-driven subsurface solutions.</div></li>
       <li><time>Jul 2026</time><div>Joined the <b>EAGE</b> Artificial Intelligence and Hydrogen and Energy Storage technical communities, and the <b>SPE DSEA</b> Technical Section, as a committee member.</div></li>
-      <li><time>2026</time><div>Paper on salinity-driven foam stability for conformance control published in <i>Scientific Reports</i> (IF 4.9).</div></li>
+      <li><time>2026</time><div>Three papers at the <b>2nd Iran InterPore Chapter Conference on Porous Media</b>: an open-source risk platform for hydrogen and CO₂ storage, physics-informed graph learning for digital rock, and interpretable models of interfacial tension for hydrogen storage.</div></li>
       <li><time>Sep 2025</time><div>Began Ph.D. research on AI for production optimization, well placement and data-driven reservoir modeling.</div></li>
       <li><time>May 2025</time><div>Served on the executive community of <b>InterPore2025</b>, the 17th Annual Meeting of the International Society for Porous Media, in Albuquerque, New Mexico.</div></li>
-      <li><time>2025</time><div>Papers published in <i>Applied Energy</i> (IF 12.2), <i>International Journal of Hydrogen Energy</i> (IF 9.2) and <i>Fuel</i> (IF 7.8).</div></li>
+      <li><time>2025</time><div>Papers published in <i>Applied Energy</i> (IF 12.2), <i>International Journal of Hydrogen Energy</i> (IF 9.2), <i>Fuel</i> (IF 7.8) and <i>Scientific Reports</i> (IF 4.9).</div></li>
     </ul>
   </div>
 </section>
 
 <style>
-.tl{display:grid;gap:16px}
-.job{display:grid;grid-template-columns:170px minmax(0,1fr);gap:22px}
-.job .when{color:var(--mute);font-size:14.5px;padding-top:3px;white-space:nowrap}
-.job .when b{display:block;color:var(--acc);font-weight:600}
-.job .card h3{font-size:18px;margin:0}
+.tl{position:relative;display:grid;gap:16px}
+.tl::before{content:"";position:absolute;left:177px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--acc),color-mix(in srgb,var(--acc) 10%,transparent))}
+.job{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:56px}
+.job::before{content:"";position:absolute;left:172px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 15%,transparent)}
+.job .when{padding-top:14px;text-align:right;white-space:nowrap}
+.job .when b{display:block;font:600 15px Sora,sans-serif;color:var(--ink)}
+.job .when span{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.job .card{padding:20px 22px;transition:border-color .2s}
+.job .card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+.jh{display:flex;gap:16px;align-items:flex-start}
+.jt.logo{background:#fff;padding:4px;overflow:hidden}.jt.logo img{width:100%;height:100%;object-fit:contain;border-radius:10px}
+.jt{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:14px;background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));color:var(--acc);font:700 12.5px/1.1 Sora,sans-serif;text-align:center;padding:4px}
+.job .card h3{font-size:18.5px;margin:2px 0 0}
 .job .org{color:var(--mute);font-size:15px;margin-top:4px}
-.job .card p{margin:10px 0 0;color:var(--mute)}
-.sub{font:600 15px Sora,sans-serif;color:var(--mute);margin:30px 0 14px}
+.roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.role-chip{font-size:13px;font-weight:500;padding:4px 10px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);color:var(--ink)}
+.job .card p{margin:12px 0 0;color:var(--mute)}
+.sub{display:flex;align-items:center;gap:12px;font:600 16px Sora,sans-serif;color:var(--ink);margin:40px 0 18px}
 .sub:first-of-type{margin-top:0}
-@media(max-width:640px){.job{grid-template-columns:1fr;gap:6px}}
+.sub .n{font:600 12.5px Inter,sans-serif;color:var(--acc);padding:2px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line))}
+.sub::after{content:"";flex:1;height:1px;background:var(--line)}
+@media(max-width:700px){.tl::before,.job::before{display:none}.job{grid-template-columns:1fr;gap:8px}.job .when{text-align:left;padding:0}.job .when b,.job .when span{display:inline;margin:0 6px 0 0}.jt{width:46px;height:46px;font-size:11px}}
 </style>
 <section class="sec" id="experience">
   <div class="wrap">
     <div class="sh"><h2>Experience</h2><p>Leadership, research and engineering</p></div>
-    <div class="sub">Current</div>
+    <div class="sub">Current roles <span class="n">5</span></div>
     <div class="tl">
-      <div class="job"><div class="when"><b>Jul 2026 –</b>Present</div><div class="card"><h3>Founder, Chairman, Chief Executive Officer and Chief Technology Officer</h3><div class="org">AI technology venture</div><p>Set technology strategy, product roadmap and R&amp;D priorities; lead solution architecture for machine learning, data analytics, natural language processing and AI automation.</p></div></div>
-      <div class="job"><div class="when"><b>Aug 2026 –</b>Present</div><div class="card"><h3>Co-founder, Research Director and Principal Applied AI Research Scientist</h3><div class="org">Geoenergy Engineering Research Lab (GERL)</div><p>Direct research across subsurface energy systems, including CCUS, underground hydrogen storage, geothermal energy and AI-driven solutions, and coordinate interdisciplinary collaboration.</p></div></div>
-      <div class="job"><div class="when"><b>Nov 2026 –</b>Present</div><div class="card"><h3>Guest Lecturer</h3><div class="org">Sharif University of Technology, Tehran</div><p>Invited to lecture at Sharif University of Technology.</p></div></div>
-      <div class="job"><div class="when"><b>Feb 2025 –</b>Present</div><div class="card"><h3>Forward-Deployed AI Engineer and Digital Oil Field Consultant</h3><div class="org">Pars Oil and Gas Company (POGC) · contract</div><p>Consultant for Well and Reservoir Facilities Management (WRFM) systems supporting oil and gas field operations, working with the Open Subsurface Data Universe (OSDU) platform to integrate and standardize well and reservoir data.</p></div></div>
-      <div class="job"><div class="when"><b>Jul 2026 –</b>Present</div><div class="card"><h3>Technical committee member</h3><div class="org">EAGE · SPE</div><p>Committee Member of the EAGE Artificial Intelligence Technical Community and of the EAGE Hydrogen and Energy Storage Technical Community, and of the SPE Data Science and Engineering Analytics (DSEA) Technical Section.</p></div></div>
+      <div class="job"><div class="when"><b>Jul 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-ai-innovators.png" alt="AI Innovators logo" width="256" height="256"></span><div><h3>Founder, Chairman, Chief Executive Officer and Chief Technology Officer</h3><div class="org">AI Innovators</div></div></div><p>Set technology strategy, product roadmap and R&amp;D priorities; lead solution architecture for machine learning, data analytics, natural language processing and AI automation.</p></div></div>
+      <div class="job"><div class="when"><b>Aug 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt logo"><img src="assets/logo-gerl.png" alt="Geoenergy Engineering Research Lab (GERL) logo" width="256" height="256"></span><div><h3>Co-founder, Research Director and Principal Applied AI Research Scientist</h3><div class="org">Geoenergy Engineering Research Lab (GERL)</div></div></div><p>Direct research across subsurface energy systems, including CCUS, underground hydrogen storage, geothermal energy and AI-driven solutions, and coordinate interdisciplinary collaboration.</p></div></div>
+      <div class="job"><div class="when"><b>Nov 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt">Sharif</span><div><h3>Guest Lecturer</h3><div class="org">Sharif University of Technology, Tehran</div></div></div><p>Guest lectures on artificial intelligence for enhanced oil recovery, from AI and machine-learning fundamentals to reservoir simulation and smart proxy modeling with CMG.</p></div></div>
+      <div class="job"><div class="when"><b>Feb 2025 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt">POGC</span><div><h3>Forward-Deployed AI Engineer and Digital Oil Field Consultant</h3><div class="org">Pars Oil and Gas Company (POGC) · contract</div></div></div><p>Consultant for Well and Reservoir Facilities Management (WRFM) systems supporting oil and gas field operations, working with the Open Subsurface Data Universe (OSDU) platform to integrate and standardize well and reservoir data.</p></div></div>
+      <div class="job"><div class="when"><b>Jul 2026 –</b><span>Present</span></div><div class="card"><div class="jh"><span class="jt">EAGE<br>SPE</span><div><h3>Technical committee member</h3><div class="org">EAGE · SPE</div></div></div><p>Committee Member of the EAGE Artificial Intelligence Technical Community and of the EAGE Hydrogen and Energy Storage Technical Community, and of the SPE Data Science and Engineering Analytics (DSEA) Technical Section.</p></div></div>
     </div>
-    <div class="sub">Previous</div>
+    <div class="sub">Previous roles <span class="n" id="pastn"></span></div>
     <div class="tl" id="past"></div>
   </div>
 </section>
 
 <style>
-.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.edu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ed .hc{margin-top:auto;padding:10px 12px;font-size:14px}
+.ed p{flex:0 0 auto;margin-bottom:16px!important}
+.edu .card{display:flex;flex-direction:column}
 .ed .deg{font:600 22px Sora,sans-serif;color:var(--acc)}
 .ed h3{font-size:16.5px;margin:8px 0 6px;line-height:1.3}
 .ed p{margin:8px 0 0;color:var(--mute);font-size:15px}
-.hon{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-@media(max-width:860px){.edu{grid-template-columns:1fr}}
+.hon{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.hc{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:color-mix(in srgb,var(--acc) 10%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 30%,var(--line));font-weight:500}
+.hc svg{flex:none;color:var(--acc)}
+@media(max-width:1100px){.edu{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.edu{grid-template-columns:1fr}}
 </style>
 <section class="sec alt" id="education">
   <div class="wrap">
-    <div class="sh"><h2>Education</h2><p>Petroleum engineering with a specialization in artificial intelligence</p></div>
+    <div class="sh"><h2>Education</h2><p>Engineering and business, each with a specialization in artificial intelligence</p></div>
     <div class="edu">
-      <div class="card ed"><div class="deg">Ph.D.</div><h3>Petroleum Engineering, focused on Reservoir Engineering, with specialization in Artificial Intelligence</h3><div class="muted">Since 2025 · GPA 4/4</div><p>Research on AI for production optimization, well placement optimization and data-driven reservoir modeling.</p></div>
-      <div class="card ed"><div class="deg">M.Sc.</div><h3>Petroleum Engineering, focused on Reservoir Engineering, with specialization in Artificial Intelligence</h3><div class="muted">2020 – 2023 · GPA 4/4</div><p>Thesis: production optimization in an oil reservoir using data mining and artificial intelligence.</p></div>
-      <div class="card ed"><div class="deg">B.Sc.</div><h3>Petroleum Engineering, focused on Drilling Engineering, with specialization in Artificial Intelligence</h3><div class="muted">2015 – 2019 · GPA 3.94/4</div><p>Thesis: predicting minimum miscibility pressure in CO₂ injection with neural networks and fuzzy logic; best-project award, mark 19.8/20.</p></div>
+      <div class="card ed"><div class="deg">Ph.D.</div><h3>Petroleum Engineering, focused on Reservoir Engineering, with specialization in Artificial Intelligence</h3><div class="muted">Since 2025 · GPA 4/4</div><p>Research on AI for production optimization, well placement optimization and data-driven reservoir modeling.</p><div class="hc"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="14" r="6"/><path d="m9 3 3 5 3-5M12 11.5l.9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2-1.45-1.4 2-.3z"/></svg><span>Selected as an Elite and Talented Student</span></div></div>
+      <div class="card ed"><div class="deg">MBA</div><h3>Master of Business Administration, with specialization in Artificial Intelligence</h3><div class="muted">Since Feb 2026</div><p>AI strategy, business models and leadership of AI-driven organizations.</p></div>
+      <div class="card ed"><div class="deg">M.Sc.</div><h3>Petroleum Engineering, focused on Reservoir Engineering, with specialization in Artificial Intelligence</h3><div class="muted">2020 – 2023 · GPA 4/4</div><p>Thesis: production optimization in an oil reservoir using data mining and artificial intelligence.</p><div class="hc"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="14" r="6"/><path d="m9 3 3 5 3-5M12 11.5l.9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2-1.45-1.4 2-.3z"/></svg><span>Top Student in Petroleum Reservoir Engineering</span></div></div>
+      <div class="card ed"><div class="deg">B.Sc.</div><h3>Petroleum Engineering, focused on Drilling Engineering, with specialization in Artificial Intelligence</h3><div class="muted">2015 – 2019 · GPA 3.94/4</div><p>Thesis: predicting minimum miscibility pressure in CO₂ injection with neural networks and fuzzy logic; best-project award, mark 19.8/20.</p><div class="hc"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="14" r="6"/><path d="m9 3 3 5 3-5M12 11.5l.9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2-1.45-1.4 2-.3z"/></svg><span>Ranked First in Petroleum Drilling Engineering</span></div></div>
     </div>
-    <div class="hon"><span class="tag">Selected as an Elite and Talented Student</span><span class="tag">Top Student in Petroleum Reservoir Engineering</span><span class="tag">Ranked First in Petroleum Drilling Engineering</span></div>
   </div>
 </section>
 
@@ -209,8 +240,37 @@
 </section>
 
 <style>
+.agrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.art{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;color:var(--ink);transition:transform .2s,border-color .2s}
+.art:hover{text-decoration:none;border-color:color-mix(in srgb,var(--acc) 50%,var(--line));transform:translateY(-3px)}
+.aimg{aspect-ratio:16/9;background:radial-gradient(80% 120% at 80% 0%,color-mix(in srgb,var(--acc) 25%,transparent),transparent 60%),var(--bg2);overflow:hidden}
+.aimg img{display:block;width:100%;height:100%;object-fit:cover}
+.ab{display:flex;flex-direction:column;flex:1;padding:18px 20px}
+.am{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.atag{font-size:12.5px;font-weight:600;color:var(--acc);padding:2px 9px;border-radius:7px;background:color-mix(in srgb,var(--acc) 14%,transparent)}
+.am time{font-size:13.5px;color:var(--mute);white-space:nowrap}
+.art h3{font-size:17.5px;line-height:1.3;margin:0}
+.art p{margin:10px 0 0;color:var(--mute);font-size:15px}
+.ar{margin-top:auto;padding-top:14px;color:var(--acc);font-weight:600;font-size:14.5px}
+.art.feat{grid-column:span 2;flex-direction:row}
+.art.feat .aimg{flex:0 0 56%;aspect-ratio:auto;min-height:100%}
+.art.feat h3{font-size:clamp(20px,2vw,26px)}
+@media(max-width:1000px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.agrid{grid-template-columns:1fr}.art.feat{grid-column:auto;flex-direction:column}.art.feat .aimg{aspect-ratio:16/9}}
+</style>
+<section class="sec alt" id="articles">
+  <div class="wrap">
+    <div class="sh"><h2>Articles</h2><p>Writing on AI agents, industrial AI and subsurface intelligence</p></div>
+    <div class="agrid">
+      <a class="art" href="https://www.linkedin.com/pulse/ai-agents-reservoir-simulation-part-2-from-workflow-matin-shahin-vaqwe"><div class="aimg"><img src="assets/art-reservoir-agents-2.jpg" alt="Cover image for AI Agents for Reservoir Simulation, Part 2: From Workflow Automation to Closed-Loop Subsurface Intelligence" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Reservoir simulation series</span><time datetime="2026-11-02">Nov 2, 2026</time></div><h3>AI Agents for Reservoir Simulation, Part 2: From Workflow Automation to Closed-Loop Subsurface Intelligence</h3><p>The simulator stays the physics engine while an AI agent coordinates data, simulation cases, machine-learning surrogates and optimization around it, closing the loop on subsurface decisions.</p><span class="ar">Read on LinkedIn →</span></div></a>
+      <a class="art" href="https://www.linkedin.com/pulse/ai-agents-reservoir-simulation-from-running-models-managing-shahin-g3zef"><div class="aimg"><img src="assets/art-reservoir-agents-1.jpg" alt="Cover image for AI Agents for Reservoir Simulation: From Running Models to Managing Subsurface Decisions" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Reservoir simulation series</span><time datetime="2026-10-14">Oct 14, 2026</time></div><h3>AI Agents for Reservoir Simulation: From Running Models to Managing Subsurface Decisions</h3><p>Reservoir simulation was never about pressing Run. How AI agents can take on problem framing, data, model building and case management around the simulator.</p><span class="ar">Read on LinkedIn →</span></div></a><a class="art" href="https://www.linkedin.com/pulse/ai-agent-product-workflow-matin-shahin-gcwrf"><div class="aimg"><img src="assets/art-agent-workflow.jpg" alt="Cover image for The AI Agent Is Not the Product. The Workflow Is." loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">AI agents</span><time datetime="2026-10-13">Oct 13, 2026</time></div><h3>The AI Agent Is Not the Product. The Workflow Is.</h3><p>Agents are everywhere, but value comes from redesigning the workflow they serve, not from the agent itself.</p><span class="ar">Read on LinkedIn →</span></div></a><a class="art" href="https://www.linkedin.com/pulse/from-forward-deployed-engineers-smes-domain-expertise-matin-shahin-vd6pe"><div class="aimg"><img src="assets/art-forward-deployed-sme.jpg" alt="Cover image for From Forward-Deployed Engineers to Forward-Deployed SMEs: Is Domain Expertise Becoming the New Bottleneck in AI?" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Enterprise AI</span><time datetime="2026-09-24">Sep 24, 2026</time></div><h3>From Forward-Deployed Engineers to Forward-Deployed SMEs: Is Domain Expertise Becoming the New Bottleneck in AI?</h3><p>As AI moves into industry, the scarce skill shifts from engineering talent near the customer to domain experts who know where AI creates value.</p><span class="ar">Read on LinkedIn →</span></div></a><a class="art" href="https://www.linkedin.com/pulse/jev-does-want-talk-you-wants-make-decisions-matin-shahin-7evve"><div class="aimg"><img src="assets/art-jev-decisions.jpg" alt="Cover image for Jev Does Not Want to Talk to You. It Wants to Make Decisions." loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Decision AI</span><time datetime="2026-09-20">Sep 20, 2026</time></div><h3>Jev Does Not Want to Talk to You. It Wants to Make Decisions.</h3><p>Beyond models that generate better answers: AI designed to make confident decisions and hand uncertain ones to people.</p><span class="ar">Read on LinkedIn →</span></div></a><a class="art" href="https://www.linkedin.com/pulse/next-ai-revolution-wont-happen-only-software-matin-shahin-u6hle"><div class="aimg"><img src="assets/art-next-ai-revolution.jpg" alt="Cover image for The Next AI Revolution Won’t Happen Only in Software" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Physical AI</span><time datetime="2026-09-19">Sep 19, 2026</time></div><h3>The Next AI Revolution Won’t Happen Only in Software</h3><p>Most of AI’s transformation so far has been digital. The next wave will reach physical systems, industry and energy.</p><span class="ar">Read on LinkedIn →</span></div></a>
+    </div>
+  </div>
+</section>
+
+<style>
 .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.proj{background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .proj img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
 .proj .b{padding:18px 20px;display:flex;flex-direction:column;flex:1}
 .proj h3{font-size:18px;margin-bottom:8px}
@@ -218,15 +278,26 @@
 .proj .tags{margin-top:12px}
 .proj .lk{display:flex;gap:16px;margin-top:auto;padding-top:14px;font-weight:500}
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
-.ind{margin-top:34px}
-.ind h3.t{font:600 15px Sora,sans-serif;color:var(--mute);margin-bottom:14px}
-.ilist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.ilist .card{background:var(--bg)}
-.ilist p{margin:0;color:var(--mute);font-size:15.5px}
+.ind{margin-top:44px}
+.indh{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;margin-bottom:18px}
+.ind h3.t{font:600 18px Sora,sans-serif;color:var(--ink);margin:0;display:flex;align-items:center;gap:10px}
+.cnt{font:600 12.5px Inter,sans-serif;color:var(--acc);padding:2px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line))}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rp{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;transition:border-color .2s}
+.rp:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+.rp[hidden]{display:none}
+.rpt{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:10px}
+.rpc{font-size:12.5px;font-weight:600;color:var(--acc);padding:2px 9px;border-radius:7px;background:color-mix(in srgb,var(--acc) 14%,transparent)}
+.rpd{font-size:13.5px;color:var(--mute);white-space:nowrap}
+.rp h3{font-size:16.5px;line-height:1.3;margin:0}
+.rpo{font-size:14px;color:var(--acc);margin-top:6px;font-weight:500}
+.rp p{margin:8px 0 0;color:var(--mute);font-size:15px}
+.pl{margin-top:auto;padding-top:10px;font-weight:500;font-size:14.5px}
+@media(max-width:1000px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.rgrid{grid-template-columns:1fr}}
 @media(max-width:900px){.more{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.feat,.more,.ilist{grid-template-columns:1fr}}
+@media(max-width:700px){.feat,.more{grid-template-columns:1fr}}
 </style>
-<section class="sec alt" id="projects">
+<section class="sec" id="projects">
   <div class="wrap">
     <div class="sh"><h2>Projects</h2><p>Open-source software and industry research</p></div>
     <div class="feat">
@@ -249,14 +320,27 @@
       <article class="proj"><div class="b"><h3>Machine Learning for Petroleum Engineering</h3><p>Asphaltene precipitation, EOR screening and virtual flow metering, each as data, Python code, Jupyter labs and a browser playground.</p><div class="tags"><span class="tag">scikit-learn</span><span class="tag">Teaching</span></div><div class="lk"><a href="https://matinshahin.github.io/ml-petroleum-engineering/">Open the playground</a><a href="https://github.com/MatinShahin/ml-petroleum-engineering">Source</a></div></div></article>
     </div>
     <div class="ind">
-      <h3 class="t">Industry and research projects</h3>
-      <div class="ilist">
-        <div class="card"><h3>AI-driven well performance and well placement optimization</h3><p>Data-to-value workflow for a giant carbonate oil field in the Middle East; winner of the WPC Energy Excellence Awards 2026.</p></div>
-        <div class="card"><h3>Intelligent field development, West Karoun</h3><p>Machine-learning models for optimal well placement and production optimization in a West Karoun oil field, at PEDEC.</p></div>
-        <div class="card"><h3>AI for drilling</h3><p>Rate-of-penetration optimization and drill-bit selection models, delivered by the team I led at DrillAI.</p></div>
-        <div class="card"><h3>Digital oil and gas fields in Iran</h3><p>Smart-field implementation algorithm and economic and feasibility analysis, with Kish Petroleum Engineering Company, at RIPI.</p></div>
-        <div class="card"><h3>AI and data science for hydrogen and CO₂ geo-storage</h3><p>Research project at Sharif University of Technology, with AI-based software for the petroleum industry.</p></div>
-        <div class="card"><h3>Large language models for hydrogen energy</h3><p>Code and analysis behind the <i>International Journal of Hydrogen Energy</i> study. <a href="https://github.com/MatinShahin/Potential_Applications_of_Innovative_AI_Based_Tools_in_Hydrogen_Energy_Development">Repository</a></p></div>
+      <div class="indh"><h3 class="t">Industry, research and academic projects <span class="cnt">18</span></h3>
+        <div class="ptabs" role="group" aria-label="Filter projects"><button type="button" data-p="all" aria-pressed="true">All</button><button type="button" data-p="i" aria-pressed="false">Industry</button><button type="button" data-p="r" aria-pressed="false">Research</button><button type="button" data-p="a" aria-pressed="false">Academic</button></div></div>
+      <div class="rgrid">
+        <article class="rp" data-c="r"><div class="rpt"><span class="rpc">Research</span><span class="rpd">Jun 2026 – Present</span></div><h3>Efficient CO₂ sequestration, mineralization and gas production</h3><div class="rpo">Sharif University of Technology</div><p>Integrated multiscale and multiphysics experimental and simulation framework, with intelligent editing of functionalized molecules, in ultramafic and clastic geological bodies.</p></article>
+        <article class="rp" data-c="r"><div class="rpt"><span class="rpc">Research</span><span class="rpd">Nov 2025 – Present</span></div><h3>Hydrogen flow behavior in porous media for underground hydrogen storage</h3><div class="rpo">Experimental research</div><p>Experimental investigation of hydrogen flow in porous media to support the design of underground hydrogen storage.</p></article>
+        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Aug 2025 – Present</span></div><h3>Well, Reservoir and Facility Management (WRFM) on OSDU</h3><div class="rpo">Pars Oil and Gas Company (POGC)</div><p>Development of a WRFM system on the OSDU data platform: standardized data models, integrated engineering workflows and digital asset management for upstream operations.</p></article>
+        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">2026</span></div><h3>AI-driven well performance and well placement optimization</h3><div class="rpo">WPC Energy Excellence Awards 2026</div><p>Data-to-value workflow for a giant carbonate oil field in the Middle East; World Rank First at the WPC Energy Excellence Awards 2026.</p></article>
+        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Apr 2024 – Oct 2026</span></div><h3>AI for drilling</h3><div class="rpo">DrillAI</div><p>Rate-of-penetration optimization and drill-bit selection models, delivered by the team Matin led.</p></article>
+        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Feb 2025 – Feb 2026</span></div><h3>Hydraulic fracturing simulation software</h3><div class="rpo">Research Institute of Petroleum Industry (RIPI)</div><p>Numerical modeling, fracture propagation analysis and engineering workflows for reservoir stimulation and production optimization.</p></article>
+        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Feb 2023 – Feb 2025</span></div><h3>Intelligent field development of a West Karoun oil field</h3><div class="rpo">PEDEC</div><p>Data-driven and AI methods for optimal well placement and production optimization in field development.</p></article>
+        <article class="rp" data-c="r"><div class="rpt"><span class="rpc">Research</span><span class="rpd">Mar 2023 – Nov 2024</span></div><h3>Decarbonization of the oil and gas industry</h3><div class="rpo">With PEDEC</div><p>Sustainable production of hydrocarbon fields through full-cycle exergy analysis, and strategies for low-carbon energy optimization.</p></article>
+        <article class="rp" data-c="r"><div class="rpt"><span class="rpc">Research</span><span class="rpd">Sep 2023 – Feb 2024</span></div><h3>Violet hydrogen production</h3><div class="rpo">Energy transition research</div><p>Research on violet hydrogen production pathways.</p></article>
+        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Jul 2023 – Dec 2023</span></div><h3>Gas well rehabilitation</h3><div class="rpo">Industry research project</div><p>Feasibility study for the rehabilitation of gas wells.</p></article>
+        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Feb 2023 – Sep 2023</span></div><h3>Digital oil and gas fields in Iran</h3><div class="rpo">Research Institute of Petroleum Industry (RIPI)</div><p>Smart-field implementation algorithm and economic and feasibility analysis, with Kish Petroleum Engineering Company.</p></article>
+        <article class="rp" data-c="r"><div class="rpt"><span class="rpc">Research</span><span class="rpd">Aug 2023 – Dec 2026</span></div><h3>AI and data science for hydrogen and CO₂ geo-storage</h3><div class="rpo">Sharif University of Technology</div><p>Research project with AI-based software for petroleum-industry applications.</p></article>
+        <article class="rp" data-c="r"><div class="rpt"><span class="rpc">Research</span><span class="rpd">2025</span></div><h3>Large language models for hydrogen energy</h3><div class="rpo">International Journal of Hydrogen Energy</div><p>Code and analysis behind the study on AI-based tools for hydrogen energy development.</p><a class="pl" href="https://github.com/MatinShahin/Potential_Applications_of_Innovative_AI_Based_Tools_in_Hydrogen_Energy_Development">Repository →</a></article>
+        <article class="rp" data-c="a"><div class="rpt"><span class="rpc">Academic</span><span class="rpd">Jul 2022 – Sep 2023</span></div><h3>Production optimization using data mining and artificial intelligence</h3><div class="rpo">M.Sc. research</div><p>Data-driven modeling for production optimization in an oil reservoir.</p></article>
+        <article class="rp" data-c="a"><div class="rpt"><span class="rpc">Academic</span><span class="rpd">Jun 2022 – Jul 2022</span></div><h3>Horizontal oil well testing and data analysis</h3><div class="rpo">Well testing</div><p>Extensive study with Saphir, IHS WellTest and Pansystem software.</p></article>
+        <article class="rp" data-c="a"><div class="rpt"><span class="rpc">Academic</span><span class="rpd">May 2021 – Jul 2021</span></div><h3>Simulation and economic evaluation of surfactant–polymer flooding</h3><div class="rpo">Best semester project</div><p>Reservoir simulation and economic analysis with Eclipse and MATLAB.</p></article>
+        <article class="rp" data-c="a"><div class="rpt"><span class="rpc">Academic</span><span class="rpd">Apr 2021 – May 2021</span></div><h3>Acidizing in a formation damaged by fines migration</h3><div class="rpo">Best semester project</div><p>Simulation of the acidizing process with StimCADE.</p></article>
+        <article class="rp" data-c="a"><div class="rpt"><span class="rpc">Academic</span><span class="rpd">Nov 2020 – Dec 2020</span></div><h3>Fluid flow in naturally fractured reservoirs</h3><div class="rpo">Best semester project</div><p>Numerical simulation with COMSOL Multiphysics.</p></article>
       </div>
     </div>
   </div>
@@ -278,14 +362,14 @@
 .aw span{color:var(--mute);font-size:15px}
 @media(max-width:900px){.aw{grid-template-columns:1fr}}@media(max-width:700px){.awf{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="awards">
+<section class="sec alt" id="awards">
   <div class="wrap">
     <div class="sh"><h2>Awards and honours</h2></div>
     <div class="awf">
       <article class="awc"><div class="ph"><img src="assets/award-wpc-2026.jpg" alt="WPC Energy Excellence Awards 2026 winner announcement for the project From Data to Value" width="1350" height="744" loading="lazy"></div>
         <div class="b"><div class="lbl">World Rank First · 2026</div><h3>WPC Energy Excellence Awards 2026</h3><p>25th WPC Energy Congress, Riyadh, Saudi Arabia · Technological Development · for <i>From Data to Value: AI-Driven Well Performance and Well Placement Optimization</i>.</p></div></article>
-      <article class="awc"><div class="ph"><img src="assets/award-dof-ceremony.jpg" alt="Matin Shahin receiving the Digital Oil Field Competition trophy at the award ceremony" width="710" height="447" loading="lazy"><img src="assets/award-dof-trophy.jpg" alt="Crystal trophy of the Shahid Tondgooyan competition in digital oil and gas fields, 1403" width="424" height="620" loading="lazy"></div>
-        <div class="b"><div class="lbl">Winner · 1403 (2024 – 2025)</div><h3>Digital Oil Field Competition</h3><p>Shahid Tondgooyan competition in digital oil and gas fields, organized by the National Iranian Oil Company (NIOC).</p></div></article>
+      <article class="awc"><div class="ph"><img src="assets/award-dof-ceremony.jpg" alt="Matin Shahin receiving the Digital Oil Field Competition trophy at the award ceremony" width="710" height="447" loading="lazy"><img src="assets/award-dof-trophy.jpg" alt="Crystal trophy of the Shahid Tondgooyan competition in digital oil and gas fields" width="424" height="620" loading="lazy"></div>
+        <div class="b"><div class="lbl">Winner</div><h3>Digital Oil Field Competition</h3><p>Shahid Tondgooyan competition in digital oil and gas fields, organized by the National Iranian Oil Company (NIOC).</p></div></article>
       <article class="awc"><div class="ph"><img src="assets/award-rehab-tpec.jpg" alt="Matin Shahin with his winner's certificate at the Tondgooyan Petroleum Engineering Competition (TPEC)" width="404" height="302" loading="lazy"></div>
         <div class="b"><div class="lbl">Winner</div><h3>Oil and Gas Well Rehabilitation Competition</h3><p>Organized by the National Iranian Oil Company (NIOC).</p></div></article>
       <article class="awc"><div class="ph"><img src="assets/award-rehab-winners.jpg" alt="Competition winners on stage holding their trophies" width="401" height="267" loading="lazy"></div>
@@ -303,11 +387,11 @@
 .sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media(max-width:760px){.sk{grid-template-columns:1fr}}
 </style>
-<section class="sec alt" id="skills">
+<section class="sec" id="skills">
   <div class="wrap">
     <div class="sh"><h2>Skills</h2></div>
     <div class="sk">
-      <div class="card"><h3 class="ich"><svg class="ic" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M22 6V12M22 52V58M6 22H12M52 22H58M32 6V12M32 52V58M6 32H12M52 32H58M42 6V12M42 52V58M6 42H12M52 42H58" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="12" y="12" width="40" height="40" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><text x="32" y="40.5" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="21" fill="currentColor">AI</text></svg>Artificial intelligence and data science</h3><div class="tags"><span class="tag">Machine learning</span><span class="tag">Deep learning</span><span class="tag">Artificial neural networks</span><span class="tag">Physics-informed and data-driven modeling</span><span class="tag">Natural language processing</span><span class="tag">Large language models and generative AI</span><span class="tag">AI agents and agentic systems</span><span class="tag">AI engineering</span><span class="tag">MLOps</span><span class="tag">Data mining and modeling</span><span class="tag">Data analysis and visualization</span><span class="tag">Optimization algorithms</span></div></div>
+      <div class="card"><h3 class="ich"><svg class="ic" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" fill-opacity=".07"/><circle cx="32" cy="32" r="24" fill="currentColor" fill-opacity=".07"/><path d="M24 4V9M24 55V60M4 24H9M55 24H60M32 4V9M32 55V60M4 32H9M55 32H60M40 4V9M40 55V60M4 40H9M55 40H60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="9" y="9" width="46" height="46" rx="10" fill="var(--bg,#0c1214)" stroke="currentColor" stroke-width="2.4"/><rect x="12.5" y="12.5" width="39" height="39" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><text x="32" y="39.6" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="19" fill="currentColor">AI</text></svg>Artificial intelligence and data science</h3><div class="tags"><span class="tag">Machine learning</span><span class="tag">Deep learning</span><span class="tag">Artificial neural networks</span><span class="tag">Physics-informed and data-driven modeling</span><span class="tag">Natural language processing</span><span class="tag">Large language models and generative AI</span><span class="tag">AI agents and agentic systems</span><span class="tag">AI engineering</span><span class="tag">MLOps</span><span class="tag">Data mining and modeling</span><span class="tag">Data analysis and visualization</span><span class="tag">Optimization algorithms</span></div></div>
       <div class="card"><h3>Programming and platforms</h3><div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Django</span><span class="tag">MATLAB</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Git and GitHub</span><span class="tag">Jupyter</span><span class="tag">Power BI</span><span class="tag">three.js</span></div></div>
       <div class="card"><h3>Engineering software</h3><div class="tags"><span class="tag">Eclipse</span><span class="tag">CMG</span><span class="tag">PIPESIM</span><span class="tag">MBAL</span><span class="tag">PVTi</span><span class="tag">StimCADE</span><span class="tag">Saphir</span><span class="tag">IHS WellTest</span><span class="tag">Pansystem</span><span class="tag">Landmark</span><span class="tag">COMSOL Multiphysics</span></div></div>
       <div class="card"><h3>Leadership and languages</h3><div class="tags"><span class="tag">AI strategy and product roadmaps</span><span class="tag">R&amp;D management</span><span class="tag">Leading data-science and ML teams</span><span class="tag">Research supervision and mentoring</span><span class="tag">Teaching and training</span><span class="tag">English (fluent)</span><span class="tag">Turkish (fluent)</span><span class="tag">Persian (native)</span></div></div>
@@ -316,7 +400,9 @@
 </section>
 
 <style>
-.svg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svg3,.svg2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svg2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+.cm h3{font-size:16.5px}
 .tile{flex:none;display:grid;place-items:center;min-width:52px;height:52px;padding:0 10px;border-radius:12px;background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));color:var(--acc);font:700 14px/1 Sora,sans-serif;letter-spacing:.01em;white-space:nowrap}
 .cmh{display:flex;gap:14px;align-items:flex-start}
 .pg{display:flex;gap:14px;align-items:flex-start}
@@ -334,9 +420,9 @@
 .side .card b{display:block;margin-bottom:4px}
 .svh{font:600 15px Sora,sans-serif;color:var(--mute);margin:0 0 14px}
 .big{font:600 34px/1 Sora,sans-serif;color:var(--acc)}
-@media(max-width:860px){.svg3,.rv{grid-template-columns:1fr}}
+@media(max-width:860px){.svg3,.svg2,.rv{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="service">
+<section class="sec alt" id="service">
   <div class="wrap">
     <div class="sh"><h2>Professional service</h2><p>Technical committees and peer review</p></div>
     <h3 class="svh">Technical committees and mentoring</h3>
@@ -344,6 +430,8 @@
       <div class="card cm"><div class="cmh"><span class="tile">EAGE</span><div><h3>Artificial Intelligence Technical Community</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
       <div class="card cm"><div class="cmh"><span class="tile">EAGE</span><div><h3>Hydrogen and Energy Storage Technical Community</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
       <div class="card cm"><div class="cmh"><span class="tile">SPE</span><div><h3>Data Science and Engineering Analytics (DSEA) Technical Section</h3><div class="since">Committee Member · since Jul 2026</div></div></div></div>
+    </div>
+    <div class="svg2">
       <div class="card cm"><div class="cmh"><span class="tile">InterPore</span><div><div class="org">InterPore · Netherlands</div><h3>AI and Machine Learning in Porous Media</h3><div class="since">Mentor · International Society for Porous Media</div></div></div></div>
       <div class="card cm"><div class="cmh"><span class="tile">InterPore</span><div><div class="org">InterPore2025</div><h3>17th Annual Meeting of the International Society for Porous Media</h3><div class="since">Executive Community Member · Albuquerque, New Mexico, USA · May 2025</div></div></div></div>
     </div>
@@ -368,16 +456,39 @@
 </section>
 
 <style>
-.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
-.contact h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:12px}
-.mail{font:600 clamp(18px,2.4vw,24px) Sora,sans-serif;word-break:break-all}
-@media(max-width:760px){.contact{grid-template-columns:1fr}}
+.cband{position:relative;overflow:hidden;border-radius:24px;border:1px solid color-mix(in srgb,var(--acc) 30%,var(--line));background:radial-gradient(90% 140% at 100% 0%,color-mix(in srgb,var(--acc) 14%,transparent),transparent 60%),var(--card);padding:clamp(28px,4vw,52px)}
+.cband .contour{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.7}
+.cband .contour .ed path{fill:none;stroke:var(--acc);stroke-width:1;opacity:.14}
+.cband .contour .nd circle{fill:var(--acc);opacity:.3}.cband .contour .nd circle.hot{opacity:.7}
+.cgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.cband h2{font-size:clamp(30px,3.8vw,46px);letter-spacing:-.01em}
+.cband .lede{color:var(--mute);margin:12px 0 22px;font-size:17px}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ca{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:12px;background:color-mix(in srgb,var(--bg) 70%,transparent);border:1px solid var(--line);font-size:15px;font-weight:500}
+.ca svg{flex:none;color:var(--acc)}
+.ccard{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 24px 60px -30px rgba(0,0,0,.6)}
+.ccard .lbl{color:var(--mute);font-size:14px}
+.mail{display:block;font:600 clamp(17px,1.9vw,22px) Sora,sans-serif;word-break:break-all;margin:4px 0 18px}
+.ccard .btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.ccard .btn{justify-content:center}
+.ccard .btn.pri{grid-column:1/-1}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}@media(max-width:520px){.areas{grid-template-columns:1fr}}
 </style>
-<section class="sec alt" id="contact">
-  <div class="wrap contact">
-    <div><h2>Let’s work together</h2><p class="muted" style="margin:0">Matin welcomes international research collaboration, high-impact publications and patents, mentoring of researchers and engineers, AI-driven innovation, and business collaboration in technology.</p></div>
-    <div><div class="muted" style="font-size:14px">Email</div><a class="mail" href="mailto:Matin.shahin97@gmail.com">Matin.shahin97@gmail.com</a>
-      <div class="btns" style="margin-top:16px"><a class="btn" href="https://www.linkedin.com/in/matinshahin/">LinkedIn</a><a class="btn" href="https://scholar.google.com/citations?user=2u84XQsAAAAJ&amp;hl=en">Scholar</a><a class="btn" href="https://github.com/MatinShahin">GitHub</a></div></div>
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="cband"><svg class="contour" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="ed"><path d="M1017 0L948 81M113 194L20 172M422 438L378 537M84 490L96 409M1062 135L1128 126M689 555L687 400M972 444L884 576M549 178L632 186M1187 136L1199 48M290 19L332 108M1199 48L1139 55M543 358L446 290M1017 0L950 12M84 490L46 616M543 358L597 393M1016 247L996 152M399 617L378 537M934 173L996 152M356 47L332 108M1128 126L1139 55M1092 301L1025 411M185 581L46 616M113 194L168 22M399 617L435 570M435 570L378 537M1025 411L1173 344M1179 617L1165 514M972 444L922 312M844 508L969 613M768 320L788 442M1070 209L996 152M1092 449L1173 344M972 444L1092 449M1187 136L1128 126M972 444L969 613M549 178L477 47M274 358L163 318M844 508L737 484M1062 135L996 152M1025 411L1092 449M996 152L948 81M543 358L422 438M687 400L737 484M256 576L262 639M238 276L163 318M850 365L922 312M477 47L356 47M950 12L822 11M597 393L643 322M113 194L99 282M934 173L948 81M113 194L73 113M399 617L336 587M1165 514L1173 344M845 164L948 81M1016 247L922 312M739 101L699 156M934 173L922 312M13 302L99 282M84 490L26 407M26 407L13 302M634 38L543 48M699 156L619 256M336 587L378 537M1016 247L1070 209M336 587L256 576M20 172L73 113M549 178L619 256M529 539L422 438M1165 514L1092 449M1187 136L1139 55M768 320L687 400M549 178L543 48M1128 126L1199 48M290 19L168 22M687 400L643 322M1092 301L1173 344M185 581L256 576M185 581L262 639M1016 247L1092 301M972 444L1025 411M20 172L13 302M689 555L788 442M96 409L163 318M950 12L948 81M1062 135L1070 209M739 101L845 164M332 108L374 244M26 407L96 409M788 442L737 484M477 47L543 48M699 156L632 186M1017 0L1139 55M290 19L356 47M1092 301L1070 209M336 587L262 639M634 38L699 156M788 442L844 508M884 576L969 613M238 276L99 282M948 81L822 11M446 290L374 244M687 400L597 393M739 101L634 38M435 570L422 438M739 101L822 11M768 320L850 365M84 490L105 597M689 555L737 484M529 539L378 537M543 358L643 322M643 322L619 256M274 358L238 276M1179 617L1092 449M788 442L850 365M274 358L374 244M632 186L619 256M73 113L168 22M934 173L845 164M163 318L99 282M46 616L105 597M529 539L435 570M884 576L844 508M185 581L105 597M238 276L374 244M446 290L422 438"/></g><g class="nd"><circle cx="543" cy="358" r="2.4"/><circle cx="113" cy="194" r="2.4"/><circle cx="972" cy="444" r="2.4"/><circle cx="1179" cy="617" r="2.4"/><circle cx="739" cy="101" r="2.4"/><circle cx="634" cy="38" r="2.4"/><circle cx="290" cy="19" r="2.4"/><circle cx="529" cy="539" r="2.4"/><circle cx="768" cy="320" r="2.4"/><circle cx="549" cy="178" r="4.2" class="hot"/><circle cx="84" cy="490" r="2.4"/><circle cx="1016" cy="247" r="4.2" class="hot"/><circle cx="1017" cy="0" r="2.4"/><circle cx="1092" cy="301" r="4.2" class="hot"/><circle cx="477" cy="47" r="2.4"/><circle cx="934" cy="173" r="2.4"/><circle cx="399" cy="617" r="2.4"/><circle cx="1165" cy="514" r="2.4"/><circle cx="1062" cy="135" r="2.4"/><circle cx="1025" cy="411" r="2.4"/><circle cx="1187" cy="136" r="2.4"/><circle cx="356" cy="47" r="2.4"/><circle cx="699" cy="156" r="2.4"/><circle cx="446" cy="290" r="2.4"/><circle cx="689" cy="555" r="2.4"/><circle cx="185" cy="581" r="2.4"/><circle cx="1128" cy="126" r="4.2" class="hot"/><circle cx="46" cy="616" r="2.4"/><circle cx="845" cy="164" r="2.4"/><circle cx="274" cy="358" r="2.4"/><circle cx="336" cy="587" r="2.4"/><circle cx="20" cy="172" r="2.4"/><circle cx="73" cy="113" r="2.4"/><circle cx="435" cy="570" r="4.2" class="hot"/><circle cx="788" cy="442" r="2.4"/><circle cx="168" cy="22" r="2.4"/><circle cx="1092" cy="449" r="4.2" class="hot"/><circle cx="26" cy="407" r="2.4"/><circle cx="1199" cy="48" r="2.4"/><circle cx="884" cy="576" r="2.4"/><circle cx="844" cy="508" r="4.2" class="hot"/><circle cx="422" cy="438" r="4.2" class="hot"/><circle cx="687" cy="400" r="2.4"/><circle cx="96" cy="409" r="4.2" class="hot"/><circle cx="597" cy="393" r="2.4"/><circle cx="1070" cy="209" r="2.4"/><circle cx="238" cy="276" r="4.2" class="hot"/><circle cx="163" cy="318" r="2.4"/><circle cx="332" cy="108" r="2.4"/><circle cx="378" cy="537" r="4.2" class="hot"/><circle cx="543" cy="48" r="2.4"/><circle cx="850" cy="365" r="2.4"/><circle cx="950" cy="12" r="2.4"/><circle cx="996" cy="152" r="2.4"/><circle cx="969" cy="613" r="2.4"/><circle cx="13" cy="302" r="2.4"/><circle cx="737" cy="484" r="2.4"/><circle cx="105" cy="597" r="2.4"/><circle cx="256" cy="576" r="4.2" class="hot"/><circle cx="1173" cy="344" r="2.4"/><circle cx="99" cy="282" r="2.4"/><circle cx="922" cy="312" r="2.4"/><circle cx="1139" cy="55" r="2.4"/><circle cx="632" cy="186" r="2.4"/><circle cx="374" cy="244" r="4.2" class="hot"/><circle cx="643" cy="322" r="2.4"/><circle cx="619" cy="256" r="2.4"/><circle cx="262" cy="639" r="4.2" class="hot"/><circle cx="948" cy="81" r="2.4"/><circle cx="822" cy="11" r="2.4"/></g></svg>
+      <div class="cgrid">
+        <div>
+          <h2>Let’s work together</h2>
+          <p class="lede">Matin welcomes collaboration with universities, companies and research groups worldwide.</p>
+          <div class="areas"><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>International research collaboration</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span>High-impact publications and patents</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M17 11l2 2 3-4"/></svg><span>Mentoring researchers and engineers</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2v3M14 2v3M10 19v3M14 19v3M2 10h3M2 14h3M19 10h3M19 14h3"/></svg><span>AI-driven innovation</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z"/><path d="M9 8V5h6v3M4 13h16"/></svg><span>Business collaboration in technology</span></div></div>
+        </div>
+        <div class="ccard">
+          <div class="lbl">Email</div>
+          <a class="mail" href="mailto:Matin.shahin97@gmail.com">Matin.shahin97@gmail.com</a>
+          <div class="btns"><a class="btn pri" href="mailto:Matin.shahin97@gmail.com">Send an email</a><a class="btn" href="https://www.linkedin.com/in/matinshahin/">LinkedIn</a><a class="btn" href="https://scholar.google.com/citations?user=2u84XQsAAAAJ&amp;hl=en">Scholar</a><a class="btn" href="https://github.com/MatinShahin">GitHub</a></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 <footer><div class="wrap"><span>© 2026 Matin Shahin</span><span>Last updated December 2026</span></div></footer>
@@ -398,7 +509,10 @@ const past=[
  ["Sep 2019","Oct 2019","Iranian Offshore Oil Company","Drilling Engineering Intern","Worked on directional-drilling design in Landmark software and wrote technical reports for the drilling engineering department."]
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById('past').innerHTML=past.map(([a,b,o,r,t])=>`<div class="job"><div class="when"><b>${esc(a)} –</b>${esc(b)}</div><div class="card"><h3>${esc(o)}</h3><div class="org">${esc(r)}</div><p>${esc(t)}</p></div></div>`).join('');
+const tiles={"Terra Altai, Houston, Texas, USA":"Terra Altai","Sepas Holding":"Sepas","DrillAI Company, Dubai, UAE":"DrillAI","Sharif University of Technology":"Sharif","PEDEC Company":"PEDEC","Research Institute of Petroleum Industry (RIPI)":"RIPI","Sahand University of Technology":"Sahand","Innovative Energy Solutions, London, UK":"IES","World Petroleum Council":"WPC","Iran Federation of Oil Industry":"IFOI","Iranian Offshore Oil Company":"IOOC"};
+document.getElementById('past').innerHTML=past.map(([a,b,o,r,t])=>`<div class="job"><div class="when"><b>${esc(a)} –</b><span>${esc(b)}</span></div><div class="card"><div class="jh"><span class="jt">${esc(tiles[o]||o.slice(0,4))}</span><div><h3>${esc(o)}</h3></div></div><div class="roles">${r.split(' · ').map(x=>`<span class="role-chip">${esc(x)}</span>`).join('')}</div><p>${esc(t)}</p></div></div>`).join('');
+document.getElementById('pastn').textContent=past.length;
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.rp').forEach(r=>{r.hidden=!(b.dataset.p==='all'||r.dataset.c===b.dataset.p)})}));
 }
 </script>
 <script src="assets/site.js"></script>
