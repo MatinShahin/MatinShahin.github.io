@@ -82,6 +82,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:600px){.ph-row{flex-direction:column;align-items:flex-start;gap:14px}.ph-row .emb{width:60px;height:60px}}
 
 /* justified body text across the site */
-p,li,.news li>div,.pub .t,.pub .a,.rp p,.art p,.course p,.ca span{text-align:justify;text-justify:inter-word}
-.sh>p,.btn,.tag,.role-chip,.ptabs,.lbl,.meta,.since,.org{text-align:left}
+p,li,.news li>div,.pub .t,.pub .a,.rp p,.art p,.course p{text-align:justify;text-justify:inter-word}
+.sh>p,.btn,.tag,.role-chip,.ptabs,.lbl,.meta,.since,.org,.role,.ca span,.proj p,.cm p,.side p,.svc p,.lede{text-align:left}
 footer,footer *{text-align:left}
+@media(max-width:600px){p,li,.news li>div,.pub .t,.pub .a,.rp p,.art p,.course p,.intro{text-align:left}}

@@ -42,7 +42,7 @@
 .kick .aichip{flex:none;width:64px;height:64px;color:var(--acc);filter:drop-shadow(0 0 16px color-mix(in srgb,var(--acc) 50%,transparent))}
 .kicker{color:var(--acc);font-weight:600;font-size:15px;line-height:1.4}
 .hero h1{font-size:clamp(42px,6.4vw,68px);letter-spacing:-.02em}
-.role{max-width:60ch;text-align:justify;margin:18px 0 0;font-size:clamp(16px,1.9vw,19px);line-height:1.55}
+.role{max-width:60ch;text-align:left;margin:18px 0 0;font-size:clamp(16px,1.9vw,19px);line-height:1.55}
 .role span{color:var(--acc);padding:0 2px;opacity:.8}
 .role b{font-weight:500}
 .hb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:560px}@media(max-width:420px){.hb{grid-template-columns:repeat(2,minmax(0,1fr))}}.hb .btn{justify-content:center}
@@ -177,8 +177,8 @@
 .job .card{padding:20px 22px;transition:border-color .2s}
 .job .card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
 .jh{display:flex;gap:16px;align-items:flex-start}
-.jt.logo{width:116px;height:76px;background:#fff;padding:6px 8px;overflow:hidden}
-.jt.logo img{display:block;max-width:100px;max-height:64px;width:auto;height:auto;border-radius:4px}
+.jt.logo{width:150px;height:96px;background:#fff;padding:7px 9px;overflow:hidden}
+.jt.logo img{display:block;max-width:132px;max-height:82px;width:auto;height:auto;border-radius:4px}
 .jt{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:14px;background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));color:var(--acc);font:700 12.5px/1.1 Sora,sans-serif;text-align:center;padding:4px}
 .job .card h3{font-size:18.5px;margin:2px 0 0}
 .job .org{color:var(--mute);font-size:15px;margin-top:4px}
@@ -192,7 +192,7 @@
 .sub:first-of-type{margin-top:0}
 .sub .n{font:600 12.5px Inter,sans-serif;color:var(--acc);padding:2px 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line))}
 .sub::after{content:"";flex:1;height:1px;background:var(--line)}
-@media(max-width:700px){.jt.logo{width:92px;height:60px}.jt.logo img{max-width:76px;max-height:48px}.tl::before,.job::before{display:none}.job{grid-template-columns:1fr;gap:8px}.job .when{text-align:left;padding:0}.job .when b,.job .when span{display:inline;margin:0 6px 0 0}.jt{width:46px;height:46px;font-size:11px}}
+@media(max-width:700px){.jt.logo{width:108px;height:70px}.jt.logo img{max-width:92px;max-height:56px}.tl::before,.job::before{display:none}.job{grid-template-columns:1fr;gap:8px}.job .when{text-align:left;padding:0}.job .when b,.job .when span{display:inline;margin:0 6px 0 0}.jt{width:46px;height:46px;font-size:11px}}
 </style>
 <section class="sec" id="experience">
   <div class="wrap">
@@ -265,7 +265,7 @@
 </style>
 <section class="sec alt" id="articles">
   <div class="wrap">
-    <div class="sh"><h2>Articles</h2><p>Writing on AI agents, industrial AI and subsurface intelligence</p></div>
+    <div class="sh"><h2>Articles</h2></div>
     <div class="agrid">
       <a class="art" href="https://www.linkedin.com/pulse/ai-agents-reservoir-simulation-part-2-from-workflow-matin-shahin-vaqwe"><div class="aimg"><img src="assets/art-reservoir-agents-2.jpg" alt="Cover image for AI Agents for Reservoir Simulation, Part 2: From Workflow Automation to Closed-Loop Subsurface Intelligence" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Reservoir simulation series</span><time datetime="2026-11-02">Nov 2, 2026</time></div><h3>AI Agents for Reservoir Simulation, Part 2: From Workflow Automation to Closed-Loop Subsurface Intelligence</h3><p>The simulator stays the physics engine while an AI agent coordinates data, simulation cases, machine-learning surrogates and optimization around it, closing the loop on subsurface decisions.</p><span class="ar">Read on LinkedIn →</span></div></a>
       <a class="art" href="https://www.linkedin.com/pulse/ai-agents-reservoir-simulation-from-running-models-managing-shahin-g3zef"><div class="aimg"><img src="assets/art-reservoir-agents-1.jpg" alt="Cover image for AI Agents for Reservoir Simulation: From Running Models to Managing Subsurface Decisions" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Reservoir simulation series</span><time datetime="2026-10-14">Oct 14, 2026</time></div><h3>AI Agents for Reservoir Simulation: From Running Models to Managing Subsurface Decisions</h3><p>Reservoir simulation was never about pressing Run. How AI agents can take on problem framing, data, model building and case management around the simulator.</p><span class="ar">Read on LinkedIn →</span></div></a><a class="art" href="https://www.linkedin.com/pulse/ai-agent-product-workflow-matin-shahin-gcwrf"><div class="aimg"><img src="assets/art-agent-workflow.jpg" alt="Cover image for The AI Agent Is Not the Product. The Workflow Is." loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">AI agents</span><time datetime="2026-10-13">Oct 13, 2026</time></div><h3>The AI Agent Is Not the Product. The Workflow Is.</h3><p>Agents are everywhere, but value comes from redesigning the workflow they serve, not from the agent itself.</p><span class="ar">Read on LinkedIn →</span></div></a><a class="art" href="https://www.linkedin.com/pulse/from-forward-deployed-engineers-smes-domain-expertise-matin-shahin-vd6pe"><div class="aimg"><img src="assets/art-forward-deployed-sme.jpg" alt="Cover image for From Forward-Deployed Engineers to Forward-Deployed SMEs: Is Domain Expertise Becoming the New Bottleneck in AI?" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Enterprise AI</span><time datetime="2026-09-24">Sep 24, 2026</time></div><h3>From Forward-Deployed Engineers to Forward-Deployed SMEs: Is Domain Expertise Becoming the New Bottleneck in AI?</h3><p>As AI moves into industry, the scarce skill shifts from engineering talent near the customer to domain experts who know where AI creates value.</p><span class="ar">Read on LinkedIn →</span></div></a><a class="art" href="https://www.linkedin.com/pulse/jev-does-want-talk-you-wants-make-decisions-matin-shahin-7evve"><div class="aimg"><img src="assets/art-jev-decisions.jpg" alt="Cover image for Jev Does Not Want to Talk to You. It Wants to Make Decisions." loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Decision AI</span><time datetime="2026-09-20">Sep 20, 2026</time></div><h3>Jev Does Not Want to Talk to You. It Wants to Make Decisions.</h3><p>Beyond models that generate better answers: AI designed to make confident decisions and hand uncertain ones to people.</p><span class="ar">Read on LinkedIn →</span></div></a><a class="art" href="https://www.linkedin.com/pulse/next-ai-revolution-wont-happen-only-software-matin-shahin-u6hle"><div class="aimg"><img src="assets/art-next-ai-revolution.jpg" alt="Cover image for The Next AI Revolution Won’t Happen Only in Software" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="ab"><div class="am"><span class="atag">Physical AI</span><time datetime="2026-09-19">Sep 19, 2026</time></div><h3>The Next AI Revolution Won’t Happen Only in Software</h3><p>Most of AI’s transformation so far has been digital. The next wave will reach physical systems, industry and energy.</p><span class="ar">Read on LinkedIn →</span></div></a>
@@ -279,7 +279,10 @@
 .proj img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
 .proj .b{padding:18px 20px;display:flex;flex-direction:column;flex:1}
 .proj h3{font-size:18px;margin-bottom:8px}
-.proj p{margin:0;color:var(--mute)}
+.proj p{margin:0;color:var(--mute);text-align:left}
+.pband{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border-bottom:1px solid var(--line);background:radial-gradient(70% 90% at 50% 40%,color-mix(in srgb,var(--acc) 22%,transparent),transparent 70%),repeating-linear-gradient(0deg,transparent 0 23px,color-mix(in srgb,var(--acc) 8%,transparent) 23px 24px),repeating-linear-gradient(90deg,transparent 0 23px,color-mix(in srgb,var(--acc) 8%,transparent) 23px 24px),var(--bg2)}
+.pbi{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;color:var(--acc);background:var(--bg);border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line))}
+.pbl{font:500 13.5px Inter,sans-serif;color:var(--mute)}
 .proj .tags{margin-top:12px}
 .proj .lk{display:flex;gap:16px;margin-top:auto;padding-top:14px;font-weight:500}
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
@@ -304,7 +307,7 @@
 </style>
 <section class="sec" id="projects">
   <div class="wrap">
-    <div class="sh"><h2>Projects</h2><p>Open-source software and industry research</p></div>
+    <div class="sh"><h2>Projects</h2><p>Open-source software and projects</p></div>
     <div class="feat">
       <article class="proj">
         <img src="assets/digital-oil-field.jpg" alt="Digital Oil Field 3D Twin: a cut-away oil field with wells, plant and reservoir" width="1280" height="640" loading="lazy">
@@ -321,8 +324,8 @@
     </div>
     <div class="more">
       <article class="proj"><img src="assets/london-register.jpg" alt="London Register of Subsurface CO2 Storage interactive overview with annual storage chart" width="1280" height="720" loading="lazy"><div class="b"><h3>London Register of CO₂ Storage, interactive edition</h3><p>An offline explorer of reported geological CO₂ storage worldwide, 1996–2025.</p><div class="lk"><a href="https://matinshahin.github.io/london-register-interactive/">Open</a><a href="https://github.com/MatinShahin/london-register-interactive">Source</a></div></div></article>
-      <article class="proj"><div class="b"><h3>Data-Driven Reservoir Modeling</h3><p>Smart proxy and top-down modeling: a Python package, a 2D waterflood simulator, field datasets, six Jupyter labs and an interactive workflow tool.</p><div class="tags"><span class="tag">Surrogate models</span><span class="tag">Python</span></div><div class="lk"><a href="https://matinshahin.github.io/data-driven-reservoir-modeling/">Open the tool</a><a href="https://github.com/MatinShahin/data-driven-reservoir-modeling">Source</a></div></div></article>
-      <article class="proj"><div class="b"><h3>Machine Learning for Petroleum Engineering</h3><p>Asphaltene precipitation, EOR screening and virtual flow metering, each as data, Python code, Jupyter labs and a browser playground.</p><div class="tags"><span class="tag">scikit-learn</span><span class="tag">Teaching</span></div><div class="lk"><a href="https://matinshahin.github.io/ml-petroleum-engineering/">Open the playground</a><a href="https://github.com/MatinShahin/ml-petroleum-engineering">Source</a></div></div></article>
+      <article class="proj"><div class="pband"><span class="pbi"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M7 15l4-5 3 3 5-7"/><circle cx="7" cy="15" r="1.2"/><circle cx="11" cy="10" r="1.2"/><circle cx="14" cy="13" r="1.2"/><circle cx="19" cy="6" r="1.2"/></svg></span><span class="pbl">Python package · simulator · labs</span></div><div class="b"><h3>Data-Driven Reservoir Modeling</h3><p>Smart proxy and top-down modeling: a Python package, a 2D waterflood simulator, field datasets, six Jupyter labs and an interactive workflow tool.</p><div class="tags"><span class="tag">Surrogate models</span><span class="tag">Python</span></div><div class="lk"><a href="https://matinshahin.github.io/data-driven-reservoir-modeling/">Open the tool</a><a href="https://github.com/MatinShahin/data-driven-reservoir-modeling">Source</a></div></div></article>
+      <article class="proj"><div class="pband"><span class="pbi"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6.8 10.2 11M7 17.2 10.2 13M13.8 11 17 6.8M13.8 13 17 17.2"/></svg></span><span class="pbl">Data · code · browser playground</span></div><div class="b"><h3>Machine Learning for Petroleum Engineering</h3><p>Asphaltene precipitation, EOR screening and virtual flow metering, each as data, Python code, Jupyter labs and a browser playground.</p><div class="tags"><span class="tag">scikit-learn</span><span class="tag">Teaching</span></div><div class="lk"><a href="https://matinshahin.github.io/ml-petroleum-engineering/">Open the playground</a><a href="https://github.com/MatinShahin/ml-petroleum-engineering">Source</a></div></div></article>
     </div>
     <div class="ind">
       <div class="indh"><h3 class="t">Industry, research and academic projects <span class="cnt">18</span></h3>
@@ -409,11 +412,11 @@
 .svg2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
 .cm h3{font-size:16.5px}
 .tile{flex:none;display:grid;place-items:center;min-width:52px;height:52px;padding:0 10px;border-radius:12px;background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));color:var(--acc);font:700 14px/1 Sora,sans-serif;letter-spacing:.01em;white-space:nowrap}
-.tile.timg{background:#fff;padding:5px 7px;overflow:hidden;width:96px;min-width:96px;height:62px}.tile.timg img{display:block;max-width:82px;max-height:52px;width:auto;height:auto;border-radius:4px}
+.tile.timg{background:#fff;padding:6px 8px;overflow:hidden;width:112px;min-width:112px;height:72px}.tile.timg img{display:block;max-width:96px;max-height:60px;width:auto;height:auto;border-radius:4px}
 .cmh{display:flex;gap:14px;align-items:flex-start}
 .pg{display:flex;gap:14px;align-items:flex-start}
-.pg .tile{min-width:128px;height:56px;font-size:13px}
-.pl2{flex:none;display:grid;place-items:center;width:128px;height:56px;padding:6px 10px;border-radius:12px;background:#fff;border:1px solid var(--line)}.pl2 img{display:block;max-width:108px;max-height:44px;width:auto;height:auto}
+.pg .tile{min-width:150px;height:64px;font-size:13px}
+.pl2{flex:none;display:grid;place-items:center;width:150px;height:64px;padding:6px 10px;border-radius:12px;background:#fff;border:1px solid var(--line)}.pl2 img{display:block;max-width:128px;max-height:50px;width:auto;height:auto}
 @media(max-width:520px){.pg{flex-direction:column;gap:8px}}
 .cm .org{font:600 13px Inter,sans-serif;color:var(--mute);margin-bottom:4px}
 .cm h3{font-size:16.5px;line-height:1.3;margin:0}
@@ -487,7 +490,7 @@
         <div>
           <h2>Let’s work together</h2>
           <p class="lede">Matin welcomes collaboration with universities, companies and research groups worldwide.</p>
-          <div class="areas"><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>International research collaboration</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span>High-impact publications and patents</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M17 11l2 2 3-4"/></svg><span>Mentoring researchers and engineers</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2v3M14 2v3M10 19v3M14 19v3M2 10h3M2 14h3M19 10h3M19 14h3"/></svg><span>AI-driven innovation</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z"/><path d="M9 8V5h6v3M4 13h16"/></svg><span>Business collaboration in technology</span></div></div>
+          <div class="areas"><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>International research collaboration</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span>High-impact publications and patents</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M17 11l2 2 3-4"/></svg><span>Mentoring researchers and engineers</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2v3M14 2v3M10 19v3M14 19v3M2 10h3M2 14h3M19 10h3M19 14h3"/></svg><span>AI-driven innovation</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z"/><path d="M9 8V5h6v3M4 13h16"/></svg><span>Business collaboration in technology</span></div><div class="ca"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span>Consulting and technical advisory in AI and energy</span></div></div>
         </div>
         <div class="ccard">
           <div class="lbl">Email</div>
