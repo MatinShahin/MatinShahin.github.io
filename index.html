@@ -41,12 +41,19 @@
 .kick{display:flex;align-items:center;gap:16px;margin-bottom:18px}
 .kick .aichip{flex:none;width:64px;height:64px;color:var(--acc);filter:drop-shadow(0 0 16px color-mix(in srgb,var(--acc) 50%,transparent))}
 .kicker{color:var(--acc);font-weight:600;font-size:15px;line-height:1.4}
+.pai{display:inline-flex;align-items:center;gap:10px;padding:9px 20px 9px 14px;border-radius:999px;font:700 18px/1 Sora,Inter,sans-serif;letter-spacing:.02em;color:var(--ink,#eef4f3);text-decoration:none!important;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(90deg,var(--acc),#7aa7ff) border-box;border:2px solid transparent;box-shadow:0 0 26px color-mix(in srgb,var(--acc) 30%,transparent);transition:box-shadow .25s,transform .25s}
+.pai *{text-decoration:none!important}
+.pai svg{color:var(--acc);width:20px;height:20px}.pai span{color:var(--acc);font-weight:600}
+.pai:hover{box-shadow:0 0 36px color-mix(in srgb,var(--acc) 50%,transparent);transform:translateY(-1px)}
+.kwrap{display:inline-flex;flex-direction:column;align-items:center;margin-bottom:14px}.kwrap .kick{margin-bottom:10px}.kwrap .kicker{text-align:center}
+.kwrap+h1{margin-top:0}
+@media(max-width:520px){.pai{font-size:17px;padding:8px 18px 8px 13px}}
 .hero h1{font-size:clamp(42px,6.4vw,68px);letter-spacing:-.02em}
-.role{max-width:60ch;text-align:left;margin:18px 0 0;font-size:clamp(16px,1.9vw,19px);line-height:1.55}
+.role{max-width:620px;text-align:left;margin:18px 0 0;font-size:clamp(15.5px,1.6vw,17.5px);line-height:1.6}
 .role span{color:var(--acc);padding:0 2px;opacity:.8}
 .role b{font-weight:500}
 .hb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:560px}@media(max-width:420px){.hb{grid-template-columns:repeat(2,minmax(0,1fr))}}.hb .btn{justify-content:center}
-.intro{text-align:justify;color:var(--mute);max-width:60ch;margin:18px 0 24px}
+.intro{text-align:justify;color:var(--mute);max-width:620px;margin:18px 0 24px}
 .photo{position:relative;display:flex;flex-direction:column;align-items:center}
 .photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:1px solid var(--line);box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 10%,transparent),0 30px 70px -30px rgba(0,0,0,.6)}
 @media(max-width:760px){.hgrid{grid-template-columns:1fr}.photo{max-width:200px;order:-1}}
@@ -55,7 +62,8 @@
   <svg class="contour" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="ed"><path d="M1017 0L948 81M113 194L20 172M422 438L378 537M84 490L96 409M1062 135L1128 126M689 555L687 400M972 444L884 576M549 178L632 186M1187 136L1199 48M290 19L332 108M1199 48L1139 55M543 358L446 290M1017 0L950 12M84 490L46 616M543 358L597 393M1016 247L996 152M399 617L378 537M934 173L996 152M356 47L332 108M1128 126L1139 55M1092 301L1025 411M185 581L46 616M113 194L168 22M399 617L435 570M435 570L378 537M1025 411L1173 344M1179 617L1165 514M972 444L922 312M844 508L969 613M768 320L788 442M1070 209L996 152M1092 449L1173 344M972 444L1092 449M1187 136L1128 126M972 444L969 613M549 178L477 47M274 358L163 318M844 508L737 484M1062 135L996 152M1025 411L1092 449M996 152L948 81M543 358L422 438M687 400L737 484M256 576L262 639M238 276L163 318M850 365L922 312M477 47L356 47M950 12L822 11M597 393L643 322M113 194L99 282M934 173L948 81M113 194L73 113M399 617L336 587M1165 514L1173 344M845 164L948 81M1016 247L922 312M739 101L699 156M934 173L922 312M13 302L99 282M84 490L26 407M26 407L13 302M634 38L543 48M699 156L619 256M336 587L378 537M1016 247L1070 209M336 587L256 576M20 172L73 113M549 178L619 256M529 539L422 438M1165 514L1092 449M1187 136L1139 55M768 320L687 400M549 178L543 48M1128 126L1199 48M290 19L168 22M687 400L643 322M1092 301L1173 344M185 581L256 576M185 581L262 639M1016 247L1092 301M972 444L1025 411M20 172L13 302M689 555L788 442M96 409L163 318M950 12L948 81M1062 135L1070 209M739 101L845 164M332 108L374 244M26 407L96 409M788 442L737 484M477 47L543 48M699 156L632 186M1017 0L1139 55M290 19L356 47M1092 301L1070 209M336 587L262 639M634 38L699 156M788 442L844 508M884 576L969 613M238 276L99 282M948 81L822 11M446 290L374 244M687 400L597 393M739 101L634 38M435 570L422 438M739 101L822 11M768 320L850 365M84 490L105 597M689 555L737 484M529 539L378 537M543 358L643 322M643 322L619 256M274 358L238 276M1179 617L1092 449M788 442L850 365M274 358L374 244M632 186L619 256M73 113L168 22M934 173L845 164M163 318L99 282M46 616L105 597M529 539L435 570M884 576L844 508M185 581L105 597M238 276L374 244M446 290L422 438"/></g><g class="nd"><circle cx="543" cy="358" r="2.4"/><circle cx="113" cy="194" r="2.4"/><circle cx="972" cy="444" r="2.4"/><circle cx="1179" cy="617" r="2.4"/><circle cx="739" cy="101" r="2.4"/><circle cx="634" cy="38" r="2.4"/><circle cx="290" cy="19" r="2.4"/><circle cx="529" cy="539" r="2.4"/><circle cx="768" cy="320" r="2.4"/><circle cx="549" cy="178" r="4.2" class="hot"/><circle cx="84" cy="490" r="2.4"/><circle cx="1016" cy="247" r="4.2" class="hot"/><circle cx="1017" cy="0" r="2.4"/><circle cx="1092" cy="301" r="4.2" class="hot"/><circle cx="477" cy="47" r="2.4"/><circle cx="934" cy="173" r="2.4"/><circle cx="399" cy="617" r="2.4"/><circle cx="1165" cy="514" r="2.4"/><circle cx="1062" cy="135" r="2.4"/><circle cx="1025" cy="411" r="2.4"/><circle cx="1187" cy="136" r="2.4"/><circle cx="356" cy="47" r="2.4"/><circle cx="699" cy="156" r="2.4"/><circle cx="446" cy="290" r="2.4"/><circle cx="689" cy="555" r="2.4"/><circle cx="185" cy="581" r="2.4"/><circle cx="1128" cy="126" r="4.2" class="hot"/><circle cx="46" cy="616" r="2.4"/><circle cx="845" cy="164" r="2.4"/><circle cx="274" cy="358" r="2.4"/><circle cx="336" cy="587" r="2.4"/><circle cx="20" cy="172" r="2.4"/><circle cx="73" cy="113" r="2.4"/><circle cx="435" cy="570" r="4.2" class="hot"/><circle cx="788" cy="442" r="2.4"/><circle cx="168" cy="22" r="2.4"/><circle cx="1092" cy="449" r="4.2" class="hot"/><circle cx="26" cy="407" r="2.4"/><circle cx="1199" cy="48" r="2.4"/><circle cx="884" cy="576" r="2.4"/><circle cx="844" cy="508" r="4.2" class="hot"/><circle cx="422" cy="438" r="4.2" class="hot"/><circle cx="687" cy="400" r="2.4"/><circle cx="96" cy="409" r="4.2" class="hot"/><circle cx="597" cy="393" r="2.4"/><circle cx="1070" cy="209" r="2.4"/><circle cx="238" cy="276" r="4.2" class="hot"/><circle cx="163" cy="318" r="2.4"/><circle cx="332" cy="108" r="2.4"/><circle cx="378" cy="537" r="4.2" class="hot"/><circle cx="543" cy="48" r="2.4"/><circle cx="850" cy="365" r="2.4"/><circle cx="950" cy="12" r="2.4"/><circle cx="996" cy="152" r="2.4"/><circle cx="969" cy="613" r="2.4"/><circle cx="13" cy="302" r="2.4"/><circle cx="737" cy="484" r="2.4"/><circle cx="105" cy="597" r="2.4"/><circle cx="256" cy="576" r="4.2" class="hot"/><circle cx="1173" cy="344" r="2.4"/><circle cx="99" cy="282" r="2.4"/><circle cx="922" cy="312" r="2.4"/><circle cx="1139" cy="55" r="2.4"/><circle cx="632" cy="186" r="2.4"/><circle cx="374" cy="244" r="4.2" class="hot"/><circle cx="643" cy="322" r="2.4"/><circle cx="619" cy="256" r="2.4"/><circle cx="262" cy="639" r="4.2" class="hot"/><circle cx="948" cy="81" r="2.4"/><circle cx="822" cy="11" r="2.4"/></g></svg>
   <div class="wrap hgrid">
     <div>
-      <div class="kick"><svg class="aichip" viewBox="0 0 64 64" width="76" height="76" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" fill-opacity=".07"/><circle cx="32" cy="32" r="24" fill="currentColor" fill-opacity=".07"/><path d="M24 4V9M24 55V60M4 24H9M55 24H60M32 4V9M32 55V60M4 32H9M55 32H60M40 4V9M40 55V60M4 40H9M55 40H60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="9" y="9" width="46" height="46" rx="10" fill="var(--bg,#0c1214)" stroke="currentColor" stroke-width="2.4"/><rect x="12.5" y="12.5" width="39" height="39" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><text x="32" y="39.6" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="19" fill="currentColor">AI</text></svg><div class="kicker">Artificial intelligence for geo-energy and the energy transition</div></div>
+      <div class="kwrap"><div class="kick"><svg class="aichip" viewBox="0 0 64 64" width="76" height="76" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" fill-opacity=".07"/><circle cx="32" cy="32" r="24" fill="currentColor" fill-opacity=".07"/><path d="M24 4V9M24 55V60M4 24H9M55 24H60M32 4V9M32 55V60M4 32H9M55 32H60M40 4V9M40 55V60M4 40H9M55 40H60" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="9" y="9" width="46" height="46" rx="10" fill="var(--bg,#0c1214)" stroke="currentColor" stroke-width="2.4"/><rect x="12.5" y="12.5" width="39" height="39" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><text x="32" y="39.6" text-anchor="middle" font-family="Sora,Inter,Arial,sans-serif" font-weight="700" font-size="19" fill="currentColor">AI</text></svg><a class="pai" href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:physics_ai" title="Physics + AI on Google Scholar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>Physics <span>+</span> AI</a></div>
+      <div class="kicker">Artificial intelligence for geo-energy and the energy transition</div></div>
       <h1>Matin Shahin</h1>
       <p class="role"><b>AI Entrepreneur</b>&nbsp;<span>|</span> <b>Chief Executive Officer</b>&nbsp;<span>|</span> <b>Chief Technology Officer</b>&nbsp;<span>|</span> <b>Principal Applied AI Research Scientist</b>&nbsp;<span>|</span> <b>Senior Machine Learning Engineer</b>&nbsp;<span>|</span> <b>Senior Geoenergy Researcher</b></p>
       <p class="intro">Matin combines physics and artificial intelligence to model flow in porous media and turn subsurface data into better engineering decisions for reservoir engineering and simulation, oil and gas production, drilling, carbon and hydrogen storage and geothermal energy, across research, industry and technology ventures.</p>
@@ -128,7 +136,7 @@
     <div>
       <div class="sh"><h2>About</h2></div>
       <p class="lead">Matin is an AI Scientist, Technology Executive, Engineer and Entrepreneur working at the intersection of artificial intelligence, scientific research, engineering and innovation. He serves in research, executive and technical leadership roles, including Principal Applied AI Research Scientist, CEO, CTO, Chief AI Officer / Head of AI, Principal AI Engineer and Senior Machine Learning Engineer.</p>
-      <p class="muted">His work combines advanced AI/ML research with engineering applications and technology development. At its core is the union of physics and artificial intelligence. He builds physics-informed machine learning, hybrid physics–AI models and data-driven surrogates that respect the laws of flow in porous media, so that AI stays accurate and trustworthy when it guides real engineering decisions. He applies this approach to reservoir and production optimization, well placement, drilling, carbon capture and storage, underground hydrogen storage and geothermal energy, and extends it with large language models and AI agents for energy research and engineering teams.</p>
+      <p class="muted">His work combines advanced AI/ML research with engineering applications and technology development. His central theme is <b class="hl">Physics + AI</b>, the union of physics and artificial intelligence. He builds physics-informed machine learning, hybrid physics–AI models and data-driven surrogates that respect the laws of flow in porous media, so that AI stays accurate and trustworthy when it guides real engineering decisions. He applies this approach to reservoir and production optimization, well placement optimization, drilling optimization, carbon capture and storage, underground hydrogen storage and geothermal energy, and extends it with large language models and AI agents for energy research and engineering teams.</p>
       <p class="muted">He is passionate about developing novel data-driven and physics-informed solutions, conducting high-impact research, and translating scientific ideas into practical technologies. His interests span academic research, industrial R&amp;D, AI strategy, technical leadership, entrepreneurship, mentoring and multidisciplinary collaboration.</p>
       <div class="vision"><b>Vision:</b> to contribute equally to scientific advancement and technology entrepreneurship, bridging academia and industry to develop impactful engineering and AI solutions.</div>
     </div>
@@ -147,7 +155,28 @@
 .news time{color:var(--acc);font-weight:600;font-size:14.5px;white-space:nowrap;padding-top:1px}
 @media(max-width:520px){.news li{grid-template-columns:1fr;gap:2px}}
 </style>
-<section class="sec alt" id="news">
+<style>
+.rareas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:960px){.rareas{grid-template-columns:1fr}}
+.acard{position:relative;overflow:hidden;border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 9%,var(--card)),var(--card) 140px);padding:22px 22px 14px}
+.acard::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--acc),transparent)}
+.ah{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.ah h3{margin:0;font-size:17px;line-height:1.3}
+.acount{font-size:12.5px;color:var(--mute);letter-spacing:.04em;text-transform:uppercase}
+.aic{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line))}
+.acard ul{list-style:none;margin:0;padding:0}
+.acard li{display:flex;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line);text-align:left;font-size:15.5px;transition:color .2s,padding .2s}
+.acard li:hover{color:var(--acc);padding-left:4px}
+.an{flex:none;font:600 12px/1 Sora,Inter,sans-serif;color:var(--acc);opacity:.8;min-width:20px}
+</style>
+<section class="sec alt" id="areas">
+  <div class="wrap">
+    <div class="sh"><h2>Work and research areas</h2><p>Where AI meets geo-energy</p></div>
+    <div class="rareas"><div class="acard"><div class="ah"><span class="aic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M7 7l2 2M15 15l2 2M17 7l-2 2M9 15l-2 2"/></svg></span><div><h3>AI and digital</h3><span class="acount">13 areas</span></div></div><ul><li><span class="an">01</span><b>Physics + AI</b></li><li><span class="an">02</span>AI in geo-energy engineering</li><li><span class="an">03</span>Machine learning and deep learning</li><li><span class="an">04</span>Generative AI</li><li><span class="an">05</span>Agentic AI and AI agents</li><li><span class="an">06</span>Large language models (LLMs) and vision-language models (VLMs)</li><li><span class="an">07</span>Computer vision</li><li><span class="an">08</span>Physics-informed neural networks and machine learning</li><li><span class="an">09</span>Data-driven modeling</li><li><span class="an">10</span>Digital twins and data analytics</li><li><span class="an">11</span>Digital oil and gas fields</li><li><span class="an">12</span>Blockchain in oil and gas</li><li><span class="an">13</span>Quantum computing</li></ul></div><div class="acard"><div class="ah"><span class="aic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c3-4 6-4 9 0s6 4 9 0M3 11c3-4 6-4 9 0s6 4 9 0M3 5h18"/></svg></span><div><h3>Reservoir and subsurface engineering</h3><span class="acount">12 areas</span></div></div><ul><li><span class="an">01</span>Reservoir engineering</li><li><span class="an">02</span>Reservoir simulation</li><li><span class="an">03</span>Data-driven reservoir modeling</li><li><span class="an">04</span>Smart proxy and surrogate modeling</li><li><span class="an">05</span>Automated history matching</li><li><span class="an">06</span>Uncertainty quantification</li><li><span class="an">07</span>Well placement optimization</li><li><span class="an">08</span>Field development planning</li><li><span class="an">09</span>Production optimization</li><li><span class="an">10</span>Drilling optimization</li><li><span class="an">11</span>Enhanced oil recovery</li><li><span class="an">12</span>Multiscale modeling</li></ul></div><div class="acard"><div class="ah"><span class="aic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10zM12 13v5"/></svg></span><div><h3>Energy transition and geoscience</h3><span class="acount">11 areas</span></div></div><ul><li><span class="an">01</span>Carbon capture and storage</li><li><span class="an">02</span>Underground hydrogen storage</li><li><span class="an">03</span>Energy storage</li><li><span class="an">04</span>Ammonia</li><li><span class="an">05</span>Geothermal energy</li><li><span class="an">06</span>Natural hydrogen and helium</li><li><span class="an">07</span>Lithium</li><li><span class="an">08</span>Flow in porous media</li><li><span class="an">09</span>Pore-scale modeling</li><li><span class="an">10</span>Computational geoscience</li><li><span class="an">11</span>Numerical simulation</li></ul></div></div>
+  </div>
+</section>
+
+<section class="sec" id="news">
   <div class="wrap">
     <div class="sh"><h2>News</h2><p>Recent milestones</p></div>
     <ul class="news">
@@ -176,7 +205,7 @@
 .job .when span{display:block;color:var(--mute);font-size:14px;margin-top:2px}
 .job .card{padding:20px 22px;transition:border-color .2s}
 .job .card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
-.jh{display:flex;gap:16px;align-items:flex-start}
+.jh{display:flex;gap:18px;align-items:center}
 .jt.logo{width:150px;height:96px;background:#fff;padding:7px 9px;overflow:hidden}
 .jt.logo img{display:block;max-width:132px;max-height:82px;width:auto;height:auto;border-radius:4px}
 .jt{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:14px;background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));color:var(--acc);font:700 12.5px/1.1 Sora,sans-serif;text-align:center;padding:4px}
@@ -194,7 +223,7 @@
 .sub::after{content:"";flex:1;height:1px;background:var(--line)}
 @media(max-width:700px){.jt.logo{width:108px;height:70px}.jt.logo img{max-width:92px;max-height:56px}.tl::before,.job::before{display:none}.job{grid-template-columns:1fr;gap:8px}.job .when{text-align:left;padding:0}.job .when b,.job .when span{display:inline;margin:0 6px 0 0}.jt{width:46px;height:46px;font-size:11px}}
 </style>
-<section class="sec" id="experience">
+<section class="sec alt" id="experience">
   <div class="wrap">
     <div class="sh"><h2>Experience</h2><p>Leadership, research and engineering</p></div>
     <div class="sub">Current roles <span class="n">6</span></div>
@@ -224,7 +253,7 @@
 .hc svg{flex:none;color:var(--acc)}
 @media(max-width:1100px){.edu{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.edu{grid-template-columns:1fr}}
 </style>
-<section class="sec alt" id="education">
+<section class="sec" id="education">
   <div class="wrap">
     <div class="sh"><h2>Education</h2><p>Engineering and business, each with a specialization in artificial intelligence</p></div>
     <div class="edu">
@@ -236,7 +265,7 @@
   </div>
 </section>
 
-<section class="sec" id="publications">
+<section class="sec alt" id="publications">
   <div class="wrap">
     <div class="sh"><h2>Journal articles</h2><p><a href="publications.html">All publications and presentations →</a></p></div>
     <ul class="pubs" id="pubs" data-only="j"></ul>
@@ -263,7 +292,7 @@
 @media(max-width:1000px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.agrid{grid-template-columns:1fr}.art.feat{grid-column:auto;flex-direction:column}.art.feat .aimg{aspect-ratio:16/9}}
 </style>
-<section class="sec alt" id="articles">
+<section class="sec" id="articles">
   <div class="wrap">
     <div class="sh"><h2>Articles</h2></div>
     <div class="agrid">
@@ -305,7 +334,7 @@
 @media(max-width:900px){.more{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.feat,.more{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="projects">
+<section class="sec alt" id="projects">
   <div class="wrap">
     <div class="sh"><h2>Projects</h2><p>Open-source software and projects</p></div>
     <div class="feat">
@@ -323,7 +352,7 @@
       </article>
     </div>
     <div class="more">
-      <article class="proj"><img src="assets/london-register.jpg" alt="London Register of Subsurface CO2 Storage interactive overview with annual storage chart" width="1280" height="720" loading="lazy"><div class="b"><h3>London Register of CO₂ Storage, interactive edition</h3><p>An offline explorer of reported geological CO₂ storage worldwide, 1996–2025.</p><div class="lk"><a href="https://matinshahin.github.io/london-register-interactive/">Open</a><a href="https://github.com/MatinShahin/london-register-interactive">Source</a></div></div></article>
+      <article class="proj"><img src="assets/london-register.jpg" alt="London Register of Subsurface CO2 Storage interactive overview with annual storage chart" width="1280" height="720" loading="lazy"><div class="b"><h3>London Register of CO₂ Storage, interactive edition</h3><p>An offline explorer of reported geological CO₂ storage worldwide, 1996–2025.</p><div class="lk"><a href="https://matinshahin.github.io/london-register-interactive/">Open the tool</a><a href="https://github.com/MatinShahin/london-register-interactive">Source</a></div></div></article>
       <article class="proj"><div class="pband"><span class="pbi"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M7 15l4-5 3 3 5-7"/><circle cx="7" cy="15" r="1.2"/><circle cx="11" cy="10" r="1.2"/><circle cx="14" cy="13" r="1.2"/><circle cx="19" cy="6" r="1.2"/></svg></span><span class="pbl">Python package · simulator · labs</span></div><div class="b"><h3>Data-Driven Reservoir Modeling</h3><p>Smart proxy and top-down modeling: a Python package, a 2D waterflood simulator, field datasets, six Jupyter labs and an interactive workflow tool.</p><div class="tags"><span class="tag">Surrogate models</span><span class="tag">Python</span></div><div class="lk"><a href="https://matinshahin.github.io/data-driven-reservoir-modeling/">Open the tool</a><a href="https://github.com/MatinShahin/data-driven-reservoir-modeling">Source</a></div></div></article>
       <article class="proj"><div class="pband"><span class="pbi"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6.8 10.2 11M7 17.2 10.2 13M13.8 11 17 6.8M13.8 13 17 17.2"/></svg></span><span class="pbl">Data · code · browser playground</span></div><div class="b"><h3>Machine Learning for Petroleum Engineering</h3><p>Asphaltene precipitation, EOR screening and virtual flow metering, each as data, Python code, Jupyter labs and a browser playground.</p><div class="tags"><span class="tag">scikit-learn</span><span class="tag">Teaching</span></div><div class="lk"><a href="https://matinshahin.github.io/ml-petroleum-engineering/">Open the playground</a><a href="https://github.com/MatinShahin/ml-petroleum-engineering">Source</a></div></div></article>
     </div>
@@ -335,7 +364,7 @@
         <article class="rp" data-c="r"><div class="rpt"><span class="rpc">Research</span><span class="rpd">Nov 2025 – Present</span></div><h3>Hydrogen flow behavior in porous media for underground hydrogen storage</h3><div class="rpo">Experimental research</div><p>Experimental investigation of hydrogen flow in porous media to support the design of underground hydrogen storage.</p></article>
         <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Aug 2025 – Present</span></div><h3>Well, Reservoir and Facility Management (WRFM) on OSDU</h3><div class="rpo">Pars Oil and Gas Company (POGC)</div><p>Development of a WRFM system on the OSDU data platform: standardized data models, integrated engineering workflows and digital asset management for upstream operations.</p></article>
         <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">2026</span></div><h3>AI-driven well performance and well placement optimization</h3><div class="rpo">WPC Energy Excellence Awards 2026</div><p>Data-to-value workflow for a giant carbonate oil field in the Middle East; World Rank First at the WPC Energy Excellence Awards 2026.</p></article>
-        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Apr 2024 – Oct 2026</span></div><h3>AI for drilling</h3><div class="rpo">DrillAI</div><p>Rate-of-penetration optimization and drill-bit selection models, delivered by the team Matin led.</p></article>
+        <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Apr 2024 – Oct 2026</span></div><h3>AI for drilling optimization</h3><div class="rpo">DrillAI</div><p>Rate-of-penetration optimization and drill-bit selection models, delivered by the team Matin led.</p></article>
         <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Feb 2025 – Feb 2026</span></div><h3>Hydraulic fracturing simulation software</h3><div class="rpo">Research Institute of Petroleum Industry (RIPI)</div><p>Numerical modeling, fracture propagation analysis and engineering workflows for reservoir stimulation and production optimization.</p></article>
         <article class="rp" data-c="i"><div class="rpt"><span class="rpc">Industry</span><span class="rpd">Feb 2023 – Feb 2025</span></div><h3>Intelligent field development of a West Karoun oil field</h3><div class="rpo">PEDEC</div><p>Data-driven and AI methods for optimal well placement and production optimization in field development.</p></article>
         <article class="rp" data-c="r"><div class="rpt"><span class="rpc">Research</span><span class="rpd">Mar 2023 – Nov 2024</span></div><h3>Decarbonization of the oil and gas industry</h3><div class="rpo">With PEDEC</div><p>Sustainable production of hydrocarbon fields through full-cycle exergy analysis, and strategies for low-carbon energy optimization.</p></article>
@@ -370,7 +399,7 @@
 .aw span{color:var(--mute);font-size:15px}
 @media(max-width:900px){.aw{grid-template-columns:1fr}}@media(max-width:700px){.awf{grid-template-columns:1fr}}
 </style>
-<section class="sec alt" id="awards">
+<section class="sec" id="awards">
   <div class="wrap">
     <div class="sh"><h2>Awards and honours</h2></div>
     <div class="awf">
@@ -395,7 +424,7 @@
 .sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media(max-width:760px){.sk{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="skills">
+<section class="sec alt" id="skills">
   <div class="wrap">
     <div class="sh"><h2>Skills</h2></div>
     <div class="sk">
@@ -414,6 +443,7 @@
 .tile{flex:none;display:grid;place-items:center;min-width:52px;height:52px;padding:0 10px;border-radius:12px;background:color-mix(in srgb,var(--acc) 14%,var(--bg));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));color:var(--acc);font:700 14px/1 Sora,sans-serif;letter-spacing:.01em;white-space:nowrap}
 .tile.timg{background:#fff;padding:6px 8px;overflow:hidden;width:112px;min-width:112px;height:72px}.tile.timg img{display:block;max-width:96px;max-height:60px;width:auto;height:auto;border-radius:4px}
 .cmh{display:flex;gap:14px;align-items:flex-start}
+.jcov{flex:none;width:78px;height:auto;border-radius:8px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .pg{display:flex;gap:14px;align-items:flex-start}
 .pg .tile{min-width:150px;height:64px;font-size:13px}
 .pl2{flex:none;display:grid;place-items:center;width:150px;height:64px;padding:6px 10px;border-radius:12px;background:#fff;border:1px solid var(--line)}.pl2 img{display:block;max-width:128px;max-height:50px;width:auto;height:auto}
@@ -432,7 +462,7 @@
 .big{font:600 34px/1 Sora,sans-serif;color:var(--acc)}
 @media(max-width:860px){.svg3,.svg2,.rv{grid-template-columns:1fr}}
 </style>
-<section class="sec alt" id="service">
+<section class="sec" id="service">
   <div class="wrap">
     <div class="sh"><h2>Professional service</h2><p>Technical committees and peer review</p></div>
     <h3 class="svh">Technical committees and mentoring</h3>
@@ -458,7 +488,7 @@
         </div>
       </div>
       <div class="side">
-        <div class="card"><div class="cmh"><span class="tile">AGU</span><div><b>Scientific code reviewer</b><p><i>Journal of Geophysical Research: Machine Learning and Computation</i></p></div></div></div>
+        <div class="card"><div class="cmh"><img class="jcov" src="assets/cover-jgr-mlc.jpg" alt="Cover of JGR Machine Learning and Computation, published by AGU and Wiley" width="196" height="258"><div><div class="org">AGU · American Geophysical Union</div><b>Scientific code reviewer</b><p><i>Journal of Geophysical Research: Machine Learning and Computation</i></p></div></div></div>
         <div class="card"><b>Memberships</b><div class="cmh" style="margin-top:10px;align-items:center"><span class="tile timg"><img src="assets/logo-wpc.png" alt="World Petroleum Council logo"></span><p>World Petroleum Council, since 2015</p></div><div class="cmh" style="margin-top:10px;align-items:center"><span class="tile timg"><img src="assets/logo-spe.png" alt="SPE logo"></span><p>Society of Petroleum Engineers, since 2015</p></div></div>
       </div>
     </div>
@@ -470,20 +500,22 @@
 .cband .contour{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.7}
 .cband .contour .ed path{fill:none;stroke:var(--acc);stroke-width:1;opacity:.14}
 .cband .contour .nd circle{fill:var(--acc);opacity:.3}.cband .contour .nd circle.hot{opacity:.7}
-.cgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.cgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
 .cband h2{font-size:clamp(30px,3.8vw,46px);letter-spacing:-.01em}
 .cband .lede{color:var(--mute);margin:12px 0 22px;font-size:17px}
 .areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .ca{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:12px;background:color-mix(in srgb,var(--bg) 70%,transparent);border:1px solid var(--line);font-size:15px;font-weight:500}
-.ca svg{flex:none;color:var(--acc)}
+.ca svg{flex:none;color:var(--acc)}.areas .ca span{flex:1;text-align:center!important}
 .ccard{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 24px 60px -30px rgba(0,0,0,.6)}
 .ccard .lbl{color:var(--mute);font-size:14px}
 .mail{display:block;font:600 clamp(17px,1.9vw,22px) Sora,sans-serif;word-break:break-all;margin:4px 0 18px}
 .ccard .btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.ccard .btn{justify-content:center}
 .ccard .btn.pri{grid-column:1/-1}
 @media(max-width:860px){.cgrid{grid-template-columns:1fr}}@media(max-width:520px){.areas{grid-template-columns:1fr}}
+.cvl{margin-top:22px;text-align:center}.cvb{display:grid;grid-template-columns:repeat(auto-fit,minmax(166px,1fr));max-width:384px;gap:10px;margin:10px auto 0}.cvbtn{display:inline-flex!important;justify-content:center!important;align-items:center;gap:10px;width:100%;max-width:186px;justify-self:center;padding:8px 8px!important;min-height:0!important;height:auto;text-align:left!important}.cvbtn svg{color:var(--acc);flex:none}.cvbtn span{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;line-height:1.2}.cvbtn b{font-size:14.5px;white-space:nowrap}.cvbtn small{font-size:12px;color:var(--mute);font-weight:500}
+.hl{color:var(--acc)}
 </style>
-<section class="sec" id="contact">
+<section class="sec alt" id="contact">
   <div class="wrap">
     <div class="cband"><svg class="contour" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="ed"><path d="M1017 0L948 81M113 194L20 172M422 438L378 537M84 490L96 409M1062 135L1128 126M689 555L687 400M972 444L884 576M549 178L632 186M1187 136L1199 48M290 19L332 108M1199 48L1139 55M543 358L446 290M1017 0L950 12M84 490L46 616M543 358L597 393M1016 247L996 152M399 617L378 537M934 173L996 152M356 47L332 108M1128 126L1139 55M1092 301L1025 411M185 581L46 616M113 194L168 22M399 617L435 570M435 570L378 537M1025 411L1173 344M1179 617L1165 514M972 444L922 312M844 508L969 613M768 320L788 442M1070 209L996 152M1092 449L1173 344M972 444L1092 449M1187 136L1128 126M972 444L969 613M549 178L477 47M274 358L163 318M844 508L737 484M1062 135L996 152M1025 411L1092 449M996 152L948 81M543 358L422 438M687 400L737 484M256 576L262 639M238 276L163 318M850 365L922 312M477 47L356 47M950 12L822 11M597 393L643 322M113 194L99 282M934 173L948 81M113 194L73 113M399 617L336 587M1165 514L1173 344M845 164L948 81M1016 247L922 312M739 101L699 156M934 173L922 312M13 302L99 282M84 490L26 407M26 407L13 302M634 38L543 48M699 156L619 256M336 587L378 537M1016 247L1070 209M336 587L256 576M20 172L73 113M549 178L619 256M529 539L422 438M1165 514L1092 449M1187 136L1139 55M768 320L687 400M549 178L543 48M1128 126L1199 48M290 19L168 22M687 400L643 322M1092 301L1173 344M185 581L256 576M185 581L262 639M1016 247L1092 301M972 444L1025 411M20 172L13 302M689 555L788 442M96 409L163 318M950 12L948 81M1062 135L1070 209M739 101L845 164M332 108L374 244M26 407L96 409M788 442L737 484M477 47L543 48M699 156L632 186M1017 0L1139 55M290 19L356 47M1092 301L1070 209M336 587L262 639M634 38L699 156M788 442L844 508M884 576L969 613M238 276L99 282M948 81L822 11M446 290L374 244M687 400L597 393M739 101L634 38M435 570L422 438M739 101L822 11M768 320L850 365M84 490L105 597M689 555L737 484M529 539L378 537M543 358L643 322M643 322L619 256M274 358L238 276M1179 617L1092 449M788 442L850 365M274 358L374 244M632 186L619 256M73 113L168 22M934 173L845 164M163 318L99 282M46 616L105 597M529 539L435 570M884 576L844 508M185 581L105 597M238 276L374 244M446 290L422 438"/></g><g class="nd"><circle cx="543" cy="358" r="2.4"/><circle cx="113" cy="194" r="2.4"/><circle cx="972" cy="444" r="2.4"/><circle cx="1179" cy="617" r="2.4"/><circle cx="739" cy="101" r="2.4"/><circle cx="634" cy="38" r="2.4"/><circle cx="290" cy="19" r="2.4"/><circle cx="529" cy="539" r="2.4"/><circle cx="768" cy="320" r="2.4"/><circle cx="549" cy="178" r="4.2" class="hot"/><circle cx="84" cy="490" r="2.4"/><circle cx="1016" cy="247" r="4.2" class="hot"/><circle cx="1017" cy="0" r="2.4"/><circle cx="1092" cy="301" r="4.2" class="hot"/><circle cx="477" cy="47" r="2.4"/><circle cx="934" cy="173" r="2.4"/><circle cx="399" cy="617" r="2.4"/><circle cx="1165" cy="514" r="2.4"/><circle cx="1062" cy="135" r="2.4"/><circle cx="1025" cy="411" r="2.4"/><circle cx="1187" cy="136" r="2.4"/><circle cx="356" cy="47" r="2.4"/><circle cx="699" cy="156" r="2.4"/><circle cx="446" cy="290" r="2.4"/><circle cx="689" cy="555" r="2.4"/><circle cx="185" cy="581" r="2.4"/><circle cx="1128" cy="126" r="4.2" class="hot"/><circle cx="46" cy="616" r="2.4"/><circle cx="845" cy="164" r="2.4"/><circle cx="274" cy="358" r="2.4"/><circle cx="336" cy="587" r="2.4"/><circle cx="20" cy="172" r="2.4"/><circle cx="73" cy="113" r="2.4"/><circle cx="435" cy="570" r="4.2" class="hot"/><circle cx="788" cy="442" r="2.4"/><circle cx="168" cy="22" r="2.4"/><circle cx="1092" cy="449" r="4.2" class="hot"/><circle cx="26" cy="407" r="2.4"/><circle cx="1199" cy="48" r="2.4"/><circle cx="884" cy="576" r="2.4"/><circle cx="844" cy="508" r="4.2" class="hot"/><circle cx="422" cy="438" r="4.2" class="hot"/><circle cx="687" cy="400" r="2.4"/><circle cx="96" cy="409" r="4.2" class="hot"/><circle cx="597" cy="393" r="2.4"/><circle cx="1070" cy="209" r="2.4"/><circle cx="238" cy="276" r="4.2" class="hot"/><circle cx="163" cy="318" r="2.4"/><circle cx="332" cy="108" r="2.4"/><circle cx="378" cy="537" r="4.2" class="hot"/><circle cx="543" cy="48" r="2.4"/><circle cx="850" cy="365" r="2.4"/><circle cx="950" cy="12" r="2.4"/><circle cx="996" cy="152" r="2.4"/><circle cx="969" cy="613" r="2.4"/><circle cx="13" cy="302" r="2.4"/><circle cx="737" cy="484" r="2.4"/><circle cx="105" cy="597" r="2.4"/><circle cx="256" cy="576" r="4.2" class="hot"/><circle cx="1173" cy="344" r="2.4"/><circle cx="99" cy="282" r="2.4"/><circle cx="922" cy="312" r="2.4"/><circle cx="1139" cy="55" r="2.4"/><circle cx="632" cy="186" r="2.4"/><circle cx="374" cy="244" r="4.2" class="hot"/><circle cx="643" cy="322" r="2.4"/><circle cx="619" cy="256" r="2.4"/><circle cx="262" cy="639" r="4.2" class="hot"/><circle cx="948" cy="81" r="2.4"/><circle cx="822" cy="11" r="2.4"/></g></svg>
       <div class="cgrid">
@@ -496,6 +528,8 @@
           <div class="lbl">Email</div>
           <a class="mail" href="mailto:Matin.shahin97@gmail.com">Matin.shahin97@gmail.com</a>
           <div class="btns"><a class="btn pri" href="mailto:Matin.shahin97@gmail.com">Send an email</a><a class="btn" href="https://www.linkedin.com/in/matinshahin/">LinkedIn</a><a class="btn" href="https://scholar.google.com/citations?user=2u84XQsAAAAJ&amp;hl=en">Scholar</a><a class="btn" href="https://github.com/MatinShahin">GitHub</a></div>
+          <div class="lbl cvl">Download CV</div>
+          <div class="cvb"><a class="btn cvbtn" href="assets/Matin-Shahin-CV-Academic.pdf" download><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span><b>Academic CV</b><small>PDF</small></span></a><a class="btn cvbtn" href="assets/Matin-Shahin-CV-Industry.pdf" download><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span><b>Professional CV</b><small>PDF</small></span></a></div>
         </div>
       </div>
     </div>
